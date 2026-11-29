@@ -1,4 +1,4 @@
-<!doctype html><html lang="sv" data-v="ak-v10s64-medhem"><head><meta charset="utf-8">
+<!doctype html><html lang="sv" data-v="ak-v10s65-granskning"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ytktr1OVORW4LliPkyXn2K/ecVWm6AshiTPsCNaHJrw=' 'sha256-RGaAAQ4XtW85HANKHMn+8tnzGNGWbeIU7WsgPmd8xMM=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://akutkompassen-popularity.hrafnkellstefans.workers.dev https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121e26">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -311,10 +311,10 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(max-width:360px){.filters .chip{padding:7px 8px;font-size:12px}.source-head h2{font-size:17px}.source-head .source-count{padding:3px 6px}.source-icon{width:28px;height:28px}.acard .nm{font-size:13px}}
 .audience-nav{display:flex;gap:4px;align-items:center}.audience-nav a{padding:8px 14px;border-radius:9px;font-size:14px;font-weight:650;text-decoration:none;color:#163c53;background:#edf4f7}.audience-nav a[aria-current]{background:#163c53;color:white}.audience-nav a:focus-visible{outline:3px solid #bc6600;outline-offset:3px}@media(max-width:700px){.audience-nav{margin-left:auto}.hwrap{flex-wrap:wrap}.hwrap .search{flex-basis:100%}}
 }</style>
-<link rel="stylesheet" href="shared.css?v=ak-v10s64-medhem">
+<link rel="stylesheet" href="shared.css?v=ak-v10s65-granskning">
 
-<script src="usability.js?v=ak-v10s64-medhem" defer></script></head><body class="adult"><header><div class="top"><button class="brand" id="home" aria-label="Till startsidan"><img src="logo-v2.png" alt="" width="48" height="48"><span>Akutkompassen<span class="brand-sub">KUNSKAPSSTÖD FÖR AKUTSJUKVÅRD</span></span></button><nav aria-label="Välj kunskapsstöd"><a href="./" aria-current="page">Vuxna <span class="nav-dot" aria-hidden="true"></span></a><a href="barn/">Barn</a><a href="medhem/">Med hem</a></nav></div></header>
-<main class="wrap"><section class="search-panel" aria-label="Sök och filtrera"><label class="searchbox" id="sbox"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="q" placeholder="Sök symtom, diagnos eller behandling…" aria-label="Sök PM och riktlinjer" autocomplete="off"><button class="app-search-clear" id="clr" aria-label="Rensa sökning">×</button><kbd>/</kbd></label></section><div class="quick" role="group" aria-label="Snabbsök"><span>Snabbsök</span><button data-query="sepsis">Sepsis</button><button data-query="andningsbesvär">Andningsbesvär</button><button data-query="bröstsmärta">Bröstsmärta</button><button data-query="stroke">Stroke</button><button data-query="procedursedering">Sedering</button></div>
+<script src="usability.js?v=ak-v10s65-granskning" defer></script></head><body class="adult"><header><div class="top"><button class="brand" id="home" aria-label="Till startsidan"><img src="logo-v2.png" alt="" width="48" height="48"><span>Akutkompassen<span class="brand-sub">KUNSKAPSSTÖD FÖR AKUTSJUKVÅRD</span></span></button><nav aria-label="Välj kunskapsstöd"><a href="./" aria-current="page">Vuxna <span class="nav-dot" aria-hidden="true"></span></a><a href="barn/">Barn</a><a href="medhem/">Med hem</a></nav></div></header>
+<main class="wrap"><section class="search-panel" aria-label="Sök och filtrera"><label class="searchbox" id="sbox"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" id="q" placeholder="Sök symtom, diagnos eller behandling…" aria-label="Sök PM och riktlinjer" autocomplete="off"><button class="app-search-clear" id="clr" aria-label="Rensa sökning">×</button><kbd>/</kbd></label></section><div class="quick" role="group" aria-label="Snabbsök"><span>Snabbsök</span><button data-query="sepsis">Sepsis</button><button data-query="andningsbesvär">Andningsbesvär</button><button data-query="bröstsmärta">Bröstsmärta</button><button data-query="stroke">Stroke</button><button data-query="procedursedering">Sedering</button></div><p class="clinical-note">Riktlinjer är ett stöd och ersätter inte klinisk bedömning. Kontrollera alltid giltighet och verksamhet i originalet.</p>
 
 <div class="workspace"><aside aria-label="Filtrera riktlinjer"><div class="sidebar-head"><h2>Kliniska områden</h2><button id="reset" class="text-button">Återställ</button></div><div id="areas" class="areas"></div><div class="source-explainer"><h3>Vilket PM gäller här?</h3><p><b>Lokala PM</b> gäller respektive verksamhet inom Region Uppsala.</p><p><b>Externa riktlinjer</b> kommer från svenska och internationella utgivare.</p><p>Kontrollera alltid verksamhet och giltighet i originalet.</p></div></aside><section class="library"><div class="source-tabs filters" role="group" aria-label="Källa"><button class="chip kind on" data-k="" aria-pressed="true">Alla källor</button><button class="chip kind" data-k="pm" aria-pressed="false">Lokala PM</button><button class="chip kind" data-k="gl" aria-pressed="false">Externa riktlinjer</button></div><div class="results-head"><div><p class="section-label">KUNSKAPSBIBLIOTEKET</p><h1 id="results-heading">PM &amp; riktlinjer</h1><p id="stat" role="status"></p><span id="ldst" hidden></span></div><div class="filters saved-filter"><button class="chip" data-f="advanced" aria-pressed="false">Visa fördjupning</button><button class="chip saved-toggle" data-f="fav" aria-pressed="false">☆ Sparade</button></div></div><p class="popularity-status" id="popularity-status" role="status"></p><div id="main"><div id="boot">Laddar…</div><noscript><p>Sökningen kräver JavaScript. Se <a href="pm/">alla PM och riktlinjer i en lista</a>.</p></noscript></div></section></div><footer><p>Akutkompassen samlar PM och riktlinjer för akutsjukvård för vuxna och barn. <a href="om/">Om Akutkompassen</a>.</p><p>Personligt urval av Kjell Stefansson · ST-läkare i akutsjukvård.</p><details><summary>Om källorna och biblioteket</summary><p>Det här är en fristående länksamling, inte en officiell webbplats för Akademiska, Karolinska eller Svenska Barnläkarföreningen. Sjukhusens PM gäller för respektive verksamhet.</p><p>Datum på korten avser dokumentets angivna datum. ”Länk kontrollerad” avser åtkomsten till källan, inte medicinsk granskning. Kontrollera aktuell version hos utgivaren. Äldre dokument markeras särskilt.</p><p>Sökningen omfattar lokala PM-texter och externa riktlinjers titlar och sökord. Originaldokument öppnas i en ny flik och kräver internet. Sparade favoriter lagras endast i den här webbläsaren.</p><p>Urvalet bygger på offentliga PM och kunskapsstöd. Inga patientuppgifter ska anges i sökfältet.</p><p>Popularitet bygger på registrerade öppningar från besökare och är ingen medicinsk rekommendation. Endast dokument-ID och ett slumpmässigt ID för varje öppning skickas till räknaren. <a href="statistik.html">Undanta dina egna öppningar</a>.</p><p>Besök och sidvisningar mäts med Cloudflare Web Analytics utan analyscookies. Statistiken identifierar inte enskilda personer. Dina sökord skickas inte som analyshändelser.</p></details><a href="barn/">Till Akutkompassen för barn</a><a href="pm/">Alla PM och riktlinjer i en lista</a></footer></main>
 <div class="reader" id="reader" hidden><div class="pane" role="dialog" aria-modal="true" aria-labelledby="rtitle">
@@ -324,7 +324,7 @@ button,a{-webkit-tap-highlight-color:transparent}
   <div class="pbody" id="pbody"></div>
 </div></div>
 
-<script src="search-terms.js?v=ak-v10s64-medhem"></script><script src="popularity-config.js?v=ak-v10s64-medhem"></script><script src="popularity.js?v=ak-v10s64-medhem"></script>
+<script src="search-terms.js?v=ak-v10s65-granskning"></script><script src="popularity-config.js?v=ak-v10s65-granskning"></script><script src="popularity.js?v=ak-v10s65-granskning"></script>
 <script type="application/json" id="data"></script>
 <script>
 (async function(){
@@ -336,7 +336,9 @@ const ORDER = Object.keys(AREAS); const NPM=DOCS.filter(d=>d.kind!=='gl').length
 const BYID = new Map(DOCS.map(d=>[d.id,d]));
 const STOP = new Set('och i att det som en på är av för med till den har de inte om ett vid kan eller så ska skall från man än men efter sig vara alla när där bör vilket samt även dessa detta denna hos under över mot ut in upp ner per st the of and in to for with or is be are by on as at an this that from not was were should may than if it its their these those which who into no do does'.replace(/[åä]/g,'a').replace(/ö/g,'o').split(' '));
 const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Only web addresses and paths on this site may become links (never javascript: or data:).
+const safeUrl=u=>{const s=String(u??'').trim();return /^(https?:\/\/|\/(?!\/)|\.\.?\/)/i.test(s)?s:'#';};
 
 // ---------- storage ----------
 const store={get(k,d){try{const v=localStorage.getItem('ak.'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem('ak.'+k,JSON.stringify(v));}catch(e){}}};
@@ -351,8 +353,8 @@ function docSearchText(d){return [d.t,d.soc||'',d.note||'',...(d.keywords||[])].
 // ---------- index ----------
 const chunks=[]; const df=new Map(); let N=0, avg=1, TERMS=[], dirty=false;
 DOCS.forEach((d,di)=>{
-  d.di=di; d.old = d.kind!=='gl' && (d.yr && +d.yr<2022 || /utgick|utgått/i.test(d.note||''));
-  d.fresh = d.yr && +d.yr>=2025; d.chunks=[]; d.loaded=false; d.tt=new Set(toks(docSearchText(d)));
+  d.di=di; d.old = d.kind!=='gl' && (AkTerms.isOldYear(d.yr) || /utgick|utgått/i.test(d.note||''));
+  d.chunks=[]; d.loaded=false; d.tt=new Set(toks(docSearchText(d)));
   d.tTitle=new Set(toks(d.t)); d.tKw=new Set(toks((d.keywords||[]).join(' '))); d.tMeta=new Set(toks([d.soc||'',d.note||''].join(' ')));
 });
 // How many documents use each title/keyword word: common ones ("akut", "behandling") weigh little.
@@ -398,11 +400,11 @@ function addText(d,c){
 }
 function reindex(){ if(!dirty) return; N=chunks.length; avg=N?chunks.reduce((a,c)=>a+c.len,0)/N:1; TERMS=[...df.keys()]; VOCAB=null; dirty=false; }
 // ---------- shards (one JSON per area, loaded on demand + prefetched in the background) ----------
-const loadedAreas=new Set(), loading=new Map(); let prefetchDone=false;
+const loadedAreas=new Set(), loading=new Map(); let prefetchDone=false, urlApplied=false; // nothing redraws the page before the address (#q=…) has been read
 function loadArea(a){
   if(!SHARDS[a]||loadedAreas.has(a)) return Promise.resolve();
   if(loading.has(a)) return loading.get(a);
-  const p=fetch(SHARDS[a]+'?v='+encodeURIComponent(DATA.v)).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(j=>{
+  const p=fetch(SHARDS[a]+'?v='+encodeURIComponent((DATA.shardHash||{})[a]||DATA.v)).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(j=>{
     Object.entries(j.docs).forEach(([id,c])=>{const d=BYID.get(id);if(d)addText(d,c);});
     loadedAreas.add(a); loading.delete(a); setLoadStat();
   }).catch(e=>{loading.delete(a);console.warn('shard',a,e);});
@@ -419,7 +421,7 @@ function refreshSearchSoon(){
   if(refreshTimer)return;
   refreshTimer=setTimeout(()=>{refreshTimer=null;if(!state.q)return;if(scrolledIntoList()){pendingRefresh=true;showPending();}else update();},350);
 }
-async function prefetchAll(){for(const a of ORDER){if(SHARDS[a]&&!loadedAreas.has(a)){await loadArea(a);if(state.q)refreshSearchSoon();}}prefetchDone=true;setLoadStat();showPending();if(!state.q&&!state.area&&$('reader').hidden&&!scrolledIntoList())update();}
+async function prefetchAll(){for(const a of ORDER){if(SHARDS[a]&&!loadedAreas.has(a)){await loadArea(a);if(state.q)refreshSearchSoon();}}prefetchDone=true;setLoadStat();showPending();if(urlApplied&&!state.q&&!state.area&&$('reader').hidden&&!scrolledIntoList())update();}
 function idf(w){const n=df.get(w)||0;return Math.log(1+(N-n+.5)/(n+.5));}
 // Swedish compounds often drop or change a final vowel: brännskada → brännskade-, lunga → lung-.
 const stemOf=w=>w.length>=7&&/[aeiouy]$/.test(w)?w.slice(0,-1):'';
@@ -560,7 +562,7 @@ function fmt(text,terms,phrases,compact){
 }
 
 // ---------- state ----------
-const state={q:'',area:null,old:false,fresh:false,fav:false,advanced:false,kind:null,expanded:new Set()};
+const state={q:'',area:null,fav:false,advanced:false,kind:null,expanded:new Set()};
 const qEl=$('q'), sbox=$('sbox');
 const PM_CHECKED=DATA.pmChecked||'';
 const MONTHS=['jan','feb','mars','april','maj','juni','juli','aug','sep','okt','nov','dec'];
@@ -568,7 +570,6 @@ function fmtDate(iso){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(iso||'');return m
 function docPass(d){
   if(d.advanced&&!state.advanced&&!state.fav)return false;
   if(state.kind==='pm'&&d.kind==='gl')return false; if(state.kind==='gl'&&d.kind!=='gl')return false;
-  if(state.old&&!d.old)return false; if(state.fresh&&!d.fresh)return false;
   if(state.fav&&!favs.has(d.id))return false;
   return true;
 }
@@ -590,8 +591,7 @@ function readerMeta(d){
     d.old?'<span class="tag warn">⚠ äldre – jämför extern riktlinje</span>':'',noteTag(d)].join('');
 }
 function favBtn(d){const on=favs.has(d.id);return `<button class="fav${on?' on':''}" data-fav="${d.id}" aria-label="${on?'Ta bort sparad':'Spara'}: ${esc(d.t)}" aria-pressed="${on}">${on?'★':'☆'}</button>`;}
-function srcLink(d){return d.kind==='gl'?`<a data-count-open="${esc(d.id)}" href="${d.url}" target="_blank" rel="noopener">${d.txt?'Källa hos utgivaren':'Öppna hos utgivaren'} ↗</a>`:`<a data-count-open="${esc(d.id)}" href="${d.url}" target="_blank" rel="noopener">${d.src?'Original (PDF)':'Original i DocPlus'} ↗</a>`;}
-function acuteLink(d){return d.summaryUrl?`<a class="acute-version" data-count-open="${esc(d.id)}" href="${esc(d.summaryUrl)}" target="_blank" rel="noopener" aria-label="Snabbguide av ${esc(d.t)} (PDF, öppnas i ny flik)" title="Visuell sammanfattning · PDF">Snabbguide ↗</a>`:'';}
+function srcLink(d){return d.kind==='gl'?`<a data-count-open="${esc(d.id)}" href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener noreferrer">${d.txt?'Källa hos utgivaren':'Öppna hos utgivaren'} ↗</a>`:`<a data-count-open="${esc(d.id)}" href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener noreferrer">${d.src?'Original (PDF)':'Original i DocPlus'} ↗</a>`;}
 function saveBtn(d){const on=favs.has(d.id);return `<button class="save${on?' on':''}" data-fav="${d.id}" aria-pressed="${on}">${on?'★ Sparad':'☆ Spara'}</button>`;}
 function bindFav(el){el.querySelectorAll('[data-fav]').forEach(b=>b.onclick=e=>{e.stopPropagation();const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);store.set('favs',[...favs]);
   document.querySelectorAll(`[data-fav="${id}"]`).forEach(x=>{const on=favs.has(id);x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);x.textContent=x.classList.contains('fav')?(on?'★':'☆'):(on?'★ Sparad':'☆ Spara');});
@@ -608,7 +608,7 @@ function docCard(d,o={}){
     +`<h3><button class="open-title">${esc(d.t)}${d.txt?'':'<span class="ext" aria-hidden="true"> ↗</span>'}</button></h3>`
     +(d.kind==='gl'&&d.soc?`<p class="publisher">${esc(d.soc)}</p>`:'')
     +`<div class="meta">${metaFor(d,o.withArea!==false)}</div>${hits}`
-    +`<div class="actions">${d.txt?'<button data-act="open">Läs här</button>':''}${srcLink(d)}${acuteLink(d)}${g&&g.hits.length>1?`<button class="more">${exp?'Visa färre träffar':`Visa alla ${g.hits.length} träffar`}</button>`:''}</div>`;
+    +`<div class="actions">${d.txt?'<button data-act="open" tabindex="-1" aria-hidden="true">Läs här</button>':''}${srcLink(d)}${g&&g.hits.length>1?`<button class="more">${exp?'Visa färre träffar':`Visa alla ${g.hits.length} träffar`}</button>`:''}</div>`;
   const open=page=>openReader(d,terms,phrases,page);
   el.querySelector('.open-title').onclick=()=>open();
   const ob=el.querySelector('[data-act=open]'); if(ob)ob.onclick=()=>open();
@@ -724,13 +724,15 @@ function update(){
 }
 
 // ---------- reader ----------
-let readerDoc=null, readerPage=0;
+let readerDoc=null, readerPage=0, lastTrigger=null;
+// While the reader is open, everything behind it is inert: Tab stays inside, screen readers read only the reader.
+function setInert(on){for(const el of document.body.children){if(el!==$('reader')&&el.tagName!=='SCRIPT')el.inert=on;}}
 function openReader(d,terms,phrases,page,fromUrl){
   if(!d) return;
-  if(!d.txt){ popularity.record(d.id);remember(d.id);window.open(d.url,'_blank','noopener'); return; }
+  if(!d.txt){ popularity.record(d.id);remember(d.id);window.open(safeUrl(d.url),'_blank','noopener'); return; }
   if(!d.loaded){ setStat('Hämtar text…'); loadArea(d.a).then(()=>{ if(d.loaded) openReader(d,terms,phrases,page,fromUrl); else setStat('Kunde inte hämta texten – kontrollera uppkopplingen.'); }); return; }
   popularity.record(d.id); remember(d.id);
-  $('rtitle').textContent=d.t; $('rmeta').innerHTML=readerMeta(d); $('ract').innerHTML=`${srcLink(d)}${acuteLink(d)}${saveBtn(d)}`; bindFav($('ract'));
+  $('rtitle').textContent=d.t; $('rmeta').innerHTML=readerMeta(d); $('ract').innerHTML=`${srcLink(d)}${saveBtn(d)}`; bindFav($('ract'));
   const body=$('pbody'), nav=$('pnav'); body.innerHTML=''; nav.innerHTML='';
   const pages=new Map(); d.chunks.forEach(c=>{if(!pages.has(c.pg))pages.set(c.pg,[]);pages.get(c.pg).push(c);});
   const hot=new Set();
@@ -749,16 +751,40 @@ function openReader(d,terms,phrases,page,fromUrl){
   select.onchange=()=>jump(numbers.indexOf(+select.value));
   nav.querySelector('[data-prev]').onclick=()=>jump(current-1);
   nav.querySelector('[data-next]').onclick=()=>jump(current+1);
+  // Long PMs: jump to a section (from the PM's own headings) and between pages with search hits.
+  const seen=new Set(), heads=[...body.querySelectorAll('.rt h4')].filter(h=>{const t=h.textContent.trim();if(t.length<3||seen.has(t))return false;seen.add(t);return true;});
+  if(heads.length>=4){
+    const sec=document.createElement('select');sec.className='sections';sec.setAttribute('aria-label','Gå till avsnitt');
+    sec.innerHTML='<option value="">Avsnitt…</option>'+heads.map((h,i)=>{h.tabIndex=-1;const t=h.textContent.trim();return `<option value="${i}">${esc(t.length>60?t.slice(0,58)+'…':t)}</option>`;}).join('');
+    sec.onchange=()=>{const h=heads[+sec.value];if(h){body.scrollTop=h.getBoundingClientRect().top-body.getBoundingClientRect().top+body.scrollTop-6;h.focus({preventScroll:true});}sec.value='';};
+    nav.appendChild(sec);
+  }
+  if(hot.size>1){
+    const nx=document.createElement('button');nx.type='button';nx.className='next-hit';nx.textContent='Nästa träff ↓';
+    nx.onclick=()=>{const hp=numbers.filter(pg=>hot.has(pg));const after=hp.find(pg=>numbers.indexOf(pg)>current);jump(numbers.indexOf(after!==undefined?after:hp[0]));};
+    nav.appendChild(nx);
+  }
   body.onscroll=()=>{let i=0;for(const sec of body.querySelectorAll('.page')){if(sec.offsetTop-body.offsetTop<=body.scrollTop+40)current=i;else break;i++;}syncPage();};
   const wasOpen=!!readerDoc; readerDoc=d; readerPage=0;
+  if(!wasOpen){const a=document.activeElement;lastTrigger=a&&a!==document.body?a:null;}
   $('reader').hidden=false;document.querySelector('.reader-details').open=false; document.body.style.overflow='hidden';
+  setInert(true); if(!wasOpen) requestAnimationFrame(()=>$('rclose').focus());
   if(!fromUrl) writeUrl(wasOpen?false:{reader:1});
   const target=page||[...hot][0]; if(target){current=Math.max(0,numbers.indexOf(+target));requestAnimationFrame(()=>{const s=$('pg'+target);if(s)body.scrollTop=s.offsetTop-body.offsetTop-6;syncPage();});} else {body.scrollTop=0;syncPage();}
 }
 function closeReader(fromUrl){
-  if($('reader').hidden)return;$('reader').hidden=true;document.body.style.overflow='';readerDoc=null;readerPage=0;
+  if($('reader').hidden)return;const closedId=readerDoc&&readerDoc.id;$('reader').hidden=true;document.body.style.overflow='';readerDoc=null;readerPage=0;setInert(false);
   if(!fromUrl){ if(history.state&&history.state.reader){try{history.back();}catch(e){}} else writeUrl(false); }
   if(!state.q&&!state.area)update(); // refreshes "Senast öppnade"
+  // Focus returns to what opened the reader, or to the same document's card if the list was redrawn
+  // (Back redraws it once more when the history entry pops, so applyUrl restores it again).
+  refocus={el:lastTrigger,id:closedId}; lastTrigger=null; restoreFocus(); setTimeout(()=>{refocus=null;},1000);
+}
+let refocus=null;
+function restoreFocus(){
+  if(!refocus)return; const t=refocus.el;
+  const back=t&&document.contains(t)?t:refocus.id?document.querySelector(`[data-doc="${CSS.escape(refocus.id)}"] .open-title`):null;
+  if(back) back.focus();
 }
 $('rclose').onclick=()=>closeReader(false);
 $('reader').addEventListener('click',e=>{if(e.target===$('reader'))closeReader(false);});
@@ -785,6 +811,7 @@ function applyUrl(){
   const d=p.get('pm')&&BYID.get(p.get('pm'));
   if(d&&d.txt){ if(readerDoc!==d) openReader(d,lastHl.terms,lastHl.phrases,+p.get('sida')||undefined,true); }
   else closeReader(true);
+  restoreFocus();
 }
 window.addEventListener('popstate',applyUrl);
 
@@ -806,17 +833,22 @@ function syncChips(){
 document.querySelectorAll('.filters .chip[data-k]').forEach(b=>b.onclick=()=>{state.kind=b.dataset.k||null;syncChips();update();});
 document.querySelectorAll('.filters .chip[data-f]').forEach(b=>b.onclick=()=>{
   const f=b.dataset.f; state[f]=!state[f];
-  if(f==='old'&&state.old)state.fresh=false; if(f==='fresh'&&state.fresh)state.old=false;
   syncChips(); update();
 });
 $('reset').onclick=goHome;
 document.querySelectorAll('[data-query]').forEach(b=>b.onclick=()=>{qEl.value=b.dataset.query;state.area=null;pendingPush={search:1};update();window.scrollTo(0,0);if(!matchMedia('(pointer:coarse)').matches)qEl.focus();});
-const bt=$('boot');if(bt)bt.remove();
+const bt=$('boot');if(bt){if(new URLSearchParams(location.hash.slice(1)).get('q'))bt.textContent='Söker i PM-texten…';else bt.remove();}
 try{history.replaceState(Object.assign({ak:1},history.state||{}),'',location.href);}catch(e){}
-popularity.load();popularity.whenReady(600).then(()=>{applyUrl();setLoadStat();});
+popularity.load();
+// A shared or reloaded search link (#q=…) waits briefly for the PM text, so its first list is complete
+// and does not reorder or show "Fler träffar" without the user doing anything.
+let prefetching=null; const startPrefetch=()=>prefetching||(prefetching=prefetchAll());
+const linkedSearch=!!new URLSearchParams(location.hash.slice(1)).get('q');
+if(linkedSearch){setLoadStat();startPrefetch();}
+Promise.all([popularity.whenReady(600),linkedSearch?Promise.race([prefetching,new Promise(r=>setTimeout(r,2500))]):null]).then(()=>{urlApplied=true;applyUrl();setLoadStat();});
 const countSource=e=>{if(e.type==='auxclick'&&e.button!==1)return;const link=e.target.closest('a[data-count-open]');if(link){popularity.record(link.dataset.countOpen);remember(link.dataset.countOpen);}};document.addEventListener('click',countSource);document.addEventListener('auxclick',countSource);
-(window.requestIdleCallback||(f=>setTimeout(f,300)))(()=>prefetchAll());
+(window.requestIdleCallback||(f=>setTimeout(f,300)))(()=>startPrefetch());
 })().catch(e=>{const m=document.getElementById('main');if(m)m.innerHTML='<div class="empty">Kunde inte läsa in data ('+e.message+'). Uppdatera webbläsaren – appen kräver Safari 16.4+/Chrome 80+.</div>';});
 </script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}</script>
-<script src="visitor-analytics.js?v=ak-v10s64-medhem"></script></body></html>
+<script src="visitor-analytics.js?v=ak-v10s65-granskning"></script></body></html>

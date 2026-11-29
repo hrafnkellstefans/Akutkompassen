@@ -3,8 +3,8 @@
 // and switches by itself at the next start. All files of one release come from one cache, so a page
 // never mixes old and new files.
 // Bump VERSION on every release (the same string as data-v in index.html, barn/index.html and medhem/index.html).
-const VERSION = 'ak-v10s64-medhem';
-const SHELL = ['./', './index.html', './om/', './om/index.html', './pm/pm.css', './shared.css', './usability.js', './search-terms.js', './popularity.js', './visitor-analytics.js', './popularity-config.js', './statistik.html', './manifest.webmanifest', './logo-v2.png', './favicon.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './ak_index.json', './akutversioner/akut-divertikulit.pdf', './akutversioner/septisk-chock.pdf', './akutversioner/inlaggning-kirurgpatient.pdf', './akutversioner/akut-brostsmarta.pdf', './akutversioner/meningit-encefalit.pdf', './akutversioner/akut-vestibulart-syndrom.pdf', './akutversioner/akut-diabetes.pdf', './barn/', './barn/index.html', './barn/app.js', './barn/data.json', './barn/manifest.webmanifest', './medhem/', './medhem/index.html', './medhem/app.js', './medhem/medhem.css', './medhem/qrcode.js', './medhem/data.json', './st-kompassen/', './st-kompassen/index.html',];
+const VERSION = 'ak-v10s65-granskning';
+const SHELL = ['./', './index.html', './om/', './om/index.html', './pm/pm.css', './shared.css', './usability.js', './search-terms.js', './popularity.js', './visitor-analytics.js', './popularity-config.js', './statistik.html', './manifest.webmanifest', './logo-v2.png', './favicon.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './ak_index.json', './barn/', './barn/index.html', './barn/app.js', './barn/data.json', './barn/manifest.webmanifest', './medhem/', './medhem/index.html', './medhem/app.js', './medhem/medhem.css', './medhem/qrcode.js', './medhem/data.json', './st-kompassen/', './st-kompassen/index.html',];
 // cache:'reload' skips the browser's HTTP cache (GitHub Pages: max-age=600), so a new release never
 // stores a ten-minute-old copy of a file from the previous one.
 const fresh = url => new Request(url, {cache: 'reload'});
@@ -14,9 +14,16 @@ self.addEventListener('install', e => {
     await c.addAll(SHELL.map(fresh));
     // PM text for all areas, so search and reading work offline from the first visit.
     // Best effort: one failed area must not stop the release from installing.
+    // Each file is keyed by its content hash (ak_index.json "shardHash"): a file that did not change
+    // since the previous release is copied from that release's cache instead of downloaded again.
     try {
       const idx = await (await c.match('./ak_index.json')).json();
-      await Promise.allSettled(Object.values(idx.shards).map(f => c.add(fresh('./' + f + '?v=' + encodeURIComponent(idx.v)))));
+      await Promise.allSettled(Object.entries(idx.shards).map(async ([area, f]) => {
+        const url = './' + f + '?v=' + encodeURIComponent((idx.shardHash || {})[area] || idx.v);
+        const old = idx.shardHash && idx.shardHash[area] ? await caches.match(url) : undefined;
+        if (old) return c.put(url, old);
+        return c.add(fresh(url));
+      }));
     } catch (err) { /* the missing areas are fetched when opened */ }
     // First visit: take over at once. A new release waits for "Uppdatera" or the next start.
     if (!self.registration.active) await self.skipWaiting();

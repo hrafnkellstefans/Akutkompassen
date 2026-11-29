@@ -188,5 +188,9 @@
   }
   return best;
  }
- root.AkTerms={fold,synonyms,distance,closest,words:()=>[...SYN.keys()]};
+ // One rule for "Äldre dokument" in Vuxna, Barn and the search pages (tools/build-seo.mjs):
+ // a local document dated before this year is flagged so the reader checks for a newer version.
+ const OLD_BEFORE=2022;
+ const isOldYear=y=>!!y&&+y<OLD_BEFORE;
+ root.AkTerms={fold,synonyms,distance,closest,words:()=>[...SYN.keys()],OLD_BEFORE,isOldYear};
 })(typeof globalThis!=='undefined'?globalThis:window);

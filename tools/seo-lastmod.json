@@ -1,14 +1,14 @@
 {
   "https://akutkompassen.se/": {
-    "sha": "47bd28cf17b5401b",
+    "sha": "1e10d19385968acb",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/barn/": {
-    "sha": "e785f9c7ddf95e6f",
+    "sha": "f4e68ba3847e82b2",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/medhem/": {
-    "sha": "fbd24cfe9bb37786",
+    "sha": "dd4520dbfa4c9ff4",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/om/": {
@@ -20,7 +20,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/89/": {
-    "sha": "ca22c4f77f5d2f0d",
+    "sha": "bde39a5bdb366378",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/144/": {
@@ -224,7 +224,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9633/": {
-    "sha": "34548ee622c94332",
+    "sha": "e91e86785c2206b1",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9680/": {
@@ -232,7 +232,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/10049/": {
-    "sha": "06accc2b920a191c",
+    "sha": "7f62d144e41efce8",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/10383/": {
@@ -272,7 +272,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/14513/": {
-    "sha": "58b157e1ea463862",
+    "sha": "c9e352d58cecdf1d",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/14742/": {
@@ -348,7 +348,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/20808/": {
-    "sha": "0d58e0f8eb97c463",
+    "sha": "13c2f89a853fc0b3",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/21087/": {
@@ -416,7 +416,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/29090/": {
-    "sha": "be4d1c63a240f68e",
+    "sha": "a450da8e6a6a2e62",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/29101/": {
@@ -492,7 +492,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/46930/": {
-    "sha": "02109fa3c631013c",
+    "sha": "d5670ae8b341b1b6",
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/57925/": {
@@ -522,33 +522,5 @@
   "https://akutkompassen.se/pm/akm-noradrenalin/": {
     "sha": "7a51aaa4bad8e36f",
     "date": "2026-11-29"
-  },
-  "https://akutkompassen.se/akutversioner/akut-brostsmarta.pdf": {
-    "sha": "f31db202aa7c903b",
-    "date": "2026-10-20"
-  },
-  "https://akutkompassen.se/akutversioner/akut-diabetes.pdf": {
-    "sha": "d3e3bd250d9afacd",
-    "date": "2026-10-20"
-  },
-  "https://akutkompassen.se/akutversioner/akut-divertikulit.pdf": {
-    "sha": "c0074afedb86d69e",
-    "date": "2026-10-20"
-  },
-  "https://akutkompassen.se/akutversioner/akut-vestibulart-syndrom.pdf": {
-    "sha": "0d08953b3fd09f08",
-    "date": "2026-10-20"
-  },
-  "https://akutkompassen.se/akutversioner/inlaggning-kirurgpatient.pdf": {
-    "sha": "370c17765793c746",
-    "date": "2026-10-20"
-  },
-  "https://akutkompassen.se/akutversioner/meningit-encefalit.pdf": {
-    "sha": "6719a94294bd9c6a",
-    "date": "2026-10-20"
-  },
-  "https://akutkompassen.se/akutversioner/septisk-chock.pdf": {
-    "sha": "b1fbedb342e3649a",
-    "date": "2026-10-20"
   }
 }

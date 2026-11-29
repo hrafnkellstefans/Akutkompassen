@@ -55,6 +55,7 @@ function worker({active = false, saved = {}, online = true} = {}) {
     async open(name) {caches.names.add(name); return cache;},
     async keys() {return [...caches.names];},
     async delete(name) {log.deleted.push(name); return caches.names.delete(name);},
+    async match(r, opt) {return cache.match(r, opt);},
   };
   const self = {
     registration: {active: active ? {} : null},
@@ -111,6 +112,16 @@ test('First visit: shell and PM text of every area are saved without the HTTP ca
   await w.run('activate');
   assert.deepEqual(w.log.deleted, ['ak-old-release']);
   assert.equal(w.log.claim, 1);
+});
+
+test('A new release copies unchanged PM text from the previous release instead of downloading it', async () => {
+  const [area, f] = Object.entries(index.shards)[0];
+  assert.ok(index.shardHash && index.shardHash[area], 'ak_index.json has shardHash (node tools/shard-hashes.mjs)');
+  const w = worker({active: true, saved: {[`/${f}?v=${index.shardHash[area]}`]: '{"docs":{}}'}});
+  await w.run('install');
+  assert.ok(!w.log.network.some(r => new URL(r.url).pathname === '/' + f), `${f} was downloaded again although unchanged`);
+  const other = Object.values(index.shards)[1];
+  assert.ok(w.log.added.some(r => new URL(r.url).pathname === '/' + other), `${other} (not cached) must still be downloaded`);
 });
 
 test('A new release waits for "Uppdatera" (or the next start) instead of switching under the reader', async () => {

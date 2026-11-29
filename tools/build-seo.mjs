@@ -4,15 +4,15 @@
 // In the app every PM opens inside the start page (/#pm=10049). Google treats all those addresses as
 // the start page, so no PM text can be found by a search. This script builds, from the same data:
 //   pm/<id>/index.html  one page per local PM with text (title, description, full text, links to
-//                       DocPlus, to the app and to the snabbguide)
+//                       DocPlus and to the app)
 //   pm/index.html       every document in the library, local PM, guidelines and Barn
-//   sitemap.xml         every page above, the two app pages and the snabbguide PDFs
+//   sitemap.xml         every page above, the app pages
 // International and national guidelines get no page of their own: they are title + link only.
 // Shared rules (documents that forbid copying, contact details kept in the original) are in
 // tools/seo-rules.cjs.
 //
 // Run after every change to ak_index.json, the ak_XX.json files, barn/data.json, index.html,
-// barn/index.html, om/index.html or the snabbguide PDFs:
+// barn/index.html, medhem/index.html or om/index.html:
 //   node tools/build-seo.mjs          writes the files above and tools/seo-lastmod.json
 //   node tools/build-seo.mjs --check  changes nothing; fails if any of them is out of date
 // tests/seo.test.cjs runs --check, so a release that forgets this step fails its tests.
@@ -26,6 +26,8 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import rules from './seo-rules.cjs';
+import '../search-terms.js'; // sets globalThis.AkTerms (shared "Äldre dokument" rule)
+const {isOldYear} = globalThis.AkTerms;
 
 const {RESERVED, redact} = rules;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -67,7 +69,7 @@ const jsonLd = obj => `<script type="application/ld+json">${JSON.stringify(obj).
 // Same rules as the apps: an older local PM (before 2022 or marked as expired) is flagged, a note
 // that says what it applies to is a plain note and anything else a warning; on Barn a document from
 // 2021 or earlier is older, and a saved library copy is marked as not verified.
-const isOld = d => d.kind !== 'gl' && ((d.yr && +d.yr < 2022) || /utgick|utgått/i.test(d.note || ''));
+const isOld = d => d.kind !== 'gl' && (isOldYear(d.yr) || /utgick|utgått/i.test(d.note || ''));
 const noteClass = note => /gäller/i.test(note) ? 'note' : 'warn';
 const barnYear = d => Number((d.date || '').slice(0, 4) || d.year || 0);
 // Links in barn/data.json are relative to /barn/; on these pages they must work from /pm/.
@@ -234,7 +236,7 @@ ${siteHead('vuxna')}
 <p class="badge">Lokalt PM · ${esc(d.src || 'Region Uppsala')}</p>
 <h1>${esc(d.t)}</h1>
 <p class="meta">${meta}</p>
-${isOld(d) ? `<p class="old"><b>Äldre dokument.</b> Kontrollera i DocPlus om det finns en nyare version.</p>\n` : ''}<p class="actions"><a class="btn primary" href="/#pm=${esc(d.id)}">Öppna i Akutkompassen</a><a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${d.src ? 'Original (PDF)' : 'Original i DocPlus'} ${ext}</a>${d.summaryUrl ? `<a class="btn guide" href="/${esc(d.summaryUrl)}" target="_blank" rel="noopener">Snabbguide (PDF) ${ext}</a>` : ''}</p>
+${isOld(d) ? `<p class="old"><b>Äldre dokument.</b> Kontrollera i DocPlus om det finns en nyare version.</p>\n` : ''}<p class="actions"><a class="btn primary" href="/#pm=${esc(d.id)}">Öppna i Akutkompassen</a><a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${d.src ? 'Original (PDF)' : 'Original i DocPlus'} ${ext}</a></p>
 <p class="source-note">${d.src ? `Textvy från originaldokumentet från ${esc(d.src)} sjukhuset, som inte finns i DocPlus. Radbrytningar och tabeller kan avvika. Kontrollera alltid att du har aktuell version.` : `Textvy från PDF-originalet i Region Uppsalas dokumentarkiv DocPlus. Radbrytningar och tabeller kan avvika${TEXT[d.id].some(c => redact(c[1]) !== c[1].normalize('NFC')) ? ', och e-postadresser och mobilnummer visas bara i originalet' : ''}. Kontrollera alltid aktuell version och layout i DocPlus.${checked}`}</p>
 </div>
 <div class="text" id="text">
@@ -265,7 +267,7 @@ function listPage() {
   };
   const guide = d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.t)} ${ext}</a><span class="m">${yearTag(d.yr, false)}${esc([d.soc, d.lvl === 'regional' ? 'Regional blankett' : d.lvl === 'nationell' ? 'Nationell riktlinje' : 'Internationell riktlinje'].filter(Boolean).join(' · '))}${d.note ? ` – ${esc(d.note)}` : ''}</span></li>`;
   const barn = d => {
-    const yr = barnYear(d), old = yr && yr <= 2021;
+    const yr = barnYear(d), old = isOldYear(yr);
     const notes = [d.publisher, old && 'Äldre dokument · kontrollera giltighet', d.archive && 'Bibliotekskopia · giltighet ej verifierad'].filter(Boolean).join(' · ');
     return `<li><a href="${esc(barnUrl(d))}" target="_blank" rel="noopener">${esc(d.title)} ${ext}</a><span class="m">${yr ? yearTag(String(yr), old) : ''}${esc(notes)}</span></li>`;
   };
@@ -305,7 +307,6 @@ ${siteFoot()}`;
 const out = new Map(); // file -> content
 out.set('pm/index.html', listPage());
 for (const d of PAGES) out.set(`pm/${d.id}/index.html`, pmPage(d));
-const guides = [...new Set(DOCS.map(d => d.summaryUrl).filter(Boolean))].sort();
 // Fingerprints ignore what is not content: the release name (ak-v10s46-…), the stylesheet
 // version and the date of the latest DocPlus check.
 const unversioned = s => s.replace(/ak-v\d+[a-z0-9]*(?:-[a-z0-9]+)*/gi, '');
@@ -317,7 +318,6 @@ const sources = [
   [`${SITE}/om/`, () => sha(unversioned(read('om/index.html')))],
   [`${SITE}/pm/`, () => sha(content(out.get('pm/index.html')))],
   ...[...PAGES].sort((a, b) => collator.compare(a.id, b.id)).map(d => [`${SITE}/pm/${d.id}/`, () => sha(content(out.get(`pm/${d.id}/index.html`)))]),
-  ...guides.map(g => [`${SITE}/${g}`, () => sha(fs.readFileSync(file(g)))]),
 ];
 const old = fs.existsSync(file(MANIFEST)) ? readJson(MANIFEST) : {};
 const manifest = {}, changed = [];

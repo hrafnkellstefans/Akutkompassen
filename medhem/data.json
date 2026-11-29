@@ -177,7 +177,8 @@
     "hjärtinfarkt",
     "kärlkramp",
     "acs"
-   ]
+   ],
+   "note": "Allmän symtomsida. Den säger inte att allvarlig orsak är utesluten och råder att ringa 112 vid stark bröstsmärta som inte går över inom 15 minuter. Berätta vad som har utretts och när patienten ska söka igen."
   },
   {
    "id": "1177-hjartsvikt",
@@ -471,7 +472,8 @@
     "buksmärta",
     "magont",
     "ont i magen"
-   ]
+   ],
+   "note": "Allmän symtomsida. Den säger inte att allvarlig orsak är utesluten. Berätta vad som har utretts och vilka tecken som ska få patienten att söka igen."
   },
   {
    "id": "1177-divertikulit",

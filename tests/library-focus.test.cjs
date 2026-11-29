@@ -14,7 +14,9 @@ async function app(t,child=false,hash='',saved=[]){
  w.eval(fs.readFileSync(path.join(root,'search-terms.js'),'utf8'));
  if(child)w.eval(fs.readFileSync(path.join(root,'barn/app.js'),'utf8'));
  else for(const s of w.document.querySelectorAll('script:not([src])'))if(s.type!=='application/json'&&s.type!=='application/ld+json')w.eval(s.textContent);
- await new Promise(r=>setTimeout(r,30));t.after(()=>w.close());return w;
+ // A linked search (#q=…) first waits for the PM text (up to 2.5 s), so wait until the list is drawn.
+ const t0=Date.now();do await new Promise(r=>setTimeout(r,30));while(!w.document.querySelector('#main .card,#main .empty,#results .card,#results .empty')&&Date.now()-t0<4000);
+ t.after(()=>w.close());return w;
 }
 test('Adult advanced references are opt-in, URL-restored, and still available in saved documents',async t=>{
  const w=await app(t,false,'#q=ARDS');const q=s=>w.document.querySelector(s);

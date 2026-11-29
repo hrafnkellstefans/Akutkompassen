@@ -62,7 +62,6 @@ test('Each PM page has its own title, description, address and links, and the wh
     assert.ok(!/noindex/.test(html), id);
     assert.ok(html.includes(`href="${esc(d.url)}"`), `${id}: link to the original in DocPlus`);
     assert.ok(html.includes(`href="/#pm=${id}"`), `${id}: link into the app`);
-    if (d.summaryUrl) assert.ok(html.includes(`href="/${d.summaryUrl}"`), `${id}: link to the snabbguide`);
     const ld = JSON.parse(/<script type="application\/ld\+json">(.+?)<\/script>/s.exec(html)[1]);
     assert.equal(ld['@graph'][0]['@id'], url);
     assert.equal(ld['@graph'][1]['@type'], 'BreadcrumbList');

@@ -4,7 +4,7 @@
 //  • Lokala PM (Vuxna) i DocPlus: jämför "Godkänt den" i dagens PDF med datumet i texten på
 //    Akutkompassen. Nyare datum i DocPlus = PM:et är reviderat och texten här behöver bytas.
 //  • Region Uppsalas PM i Barn: jämför samma datum med datumet på kortet.
-//  • Alla länkar (riktlinjer, Karolinska, nationella källor): finns sidan kvar?
+//  • Alla länkar (riktlinjer, Karolinska, nationella källor, patientinformation i Med hem): finns sidan kvar?
 //
 // Kör: node tools/check-links.mjs [--report rapport.md] [--json rapport.json] [--only pm|links]
 // Kräver Node 20 eller senare. Datumjämförelsen kräver pdftotext (poppler-utils); utan det
@@ -93,13 +93,14 @@ function classify(r, url) {
 
 // ---------- the check ----------
 export async function check() {
-  const adult = await json('ak_index.json'), barn = await json('barn/data.json');
+  const adult = await json('ak_index.json'), barn = await json('barn/data.json'), medhem = await json('medhem/data.json');
   const stored = new Map();
   for (const f of Object.values(adult.shards)) for (const [id, blocks] of Object.entries((await json(f)).docs)) stored.set(id, approvalDate(blocks.slice(0, 3).map(b => b[1]).join('\n')));
   const pdf = await hasPdftotext();
   const items = [
     ...adult.docs.map(d => ({lib: 'Vuxna', id: d.id, title: d.t, url: d.url, docplus: /publikdocplus/.test(d.url) && d.kind !== 'gl', known: stored.get(d.id) || d.publishedOn || null, knownLabel: 'texten på Akutkompassen'})),
     ...barn.docs.map(d => ({lib: 'Barn', id: d.id, title: d.title, url: /^https?:/.test(d.url) ? d.url : new URL(d.url.replace(/^\.\.\//, ''), 'https://akutkompassen.se/').href, docplus: /publikdocplus/.test(d.url), known: d.date || null, knownLabel: 'datumet på kortet'})),
+    ...medhem.docs.map(d => ({lib: 'Med hem', id: d.id, title: d.title, url: d.url, docplus: false, known: null, knownLabel: ''})),
   ].filter(x => !only || (only === 'pm' ? x.docplus : !x.docplus));
   const results = await pool(items, async x => {
     const r = await get(x.url, {body: x.docplus && pdf});
@@ -122,7 +123,7 @@ export function report({date, pdf, results}) {
   const revised = of('revised'), older = of('older'), notpdf = of('notpdf'), gone = of('gone'), blocked = of('blocked'), unreachable = of('unreachable'), moved = of('moved');
   const findings = revised.length + older.length + notpdf.length + gone.length + moved.length;
   lines.push(`<!-- findings: ${findings} -->`, `# PM- och länkkontroll ${date}`, '',
-    `Kontrollerade ${results.length} dokument: ${results.filter(r => r.lib === 'Vuxna').length} i Vuxna och ${results.filter(r => r.lib === 'Barn').length} i Barn, varav ${results.filter(r => r.docplus).length} i DocPlus.` +
+    `Kontrollerade ${results.length} dokument: ${results.filter(r => r.lib === 'Vuxna').length} i Vuxna, ${results.filter(r => r.lib === 'Barn').length} i Barn och ${results.filter(r => r.lib === 'Med hem').length} i Med hem, varav ${results.filter(r => r.docplus).length} i DocPlus.` +
     ` Ingenting ändras automatiskt på webbplatsen.`);
   if (!pdf) lines.push('', '> pdftotext saknas, så datum i DocPlus jämfördes inte. Bara länkarna kontrollerades.');
   if (!findings) lines.push('', '**Inga avvikelser.** Alla PM har samma godkännandedatum som i DocPlus, och ingen länk är borttagen eller flyttad.');

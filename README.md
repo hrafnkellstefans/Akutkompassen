@@ -372,3 +372,40 @@ Ny tredje sektion bredvid Vuxna och Barn: **Med hem** (`/medhem/`) – länkar t
 **Lägga till en länk:** ny post i `medhem/data.json` (`id`, `title`, `area`, `group` = vuxen/barn/alla, `url`, `publisher`, `format`, `scope`, `checked`, `keywords`), kör `node tools/build-seo.mjs` och `npm test`.
 
 Saknas fortfarande: en svensk patientlapp för "bröstsmärta – hjärtinfarkt uteslutet" och "buksmärta utan säker diagnos".
+
+## Extern granskning 29 november 2026 (ak-v10s65-granskning)
+
+Åtgärder efter en extern kodgranskning (Gemini) av hela källkoden.
+
+**Klinisk styrning**
+- **Snabbguiderna är borttagna.** De sju PDF:erna i `akutversioner/` (testdokument, inte granskade av PM-författarna) är raderade, liksom knappen "Snabbguide" på korten, i läsvyn och på PM-sidorna, `summaryUrl` i `ak_index.json` och PDF:erna i sitemap och offline-cache.
+- **Synlig ansvarstext** under sökfältet på Vuxna, Barn och Med hem: "Riktlinjer är ett stöd och ersätter inte klinisk bedömning…" (Med hem: att patientinformationen inte ersätter läkarens egna råd).
+- **Med hem:** "Ont i bröstet" och "Ont i magen hos vuxna" har en notis till läkaren om att 1177-sidorna inte säger att allvarlig orsak är utesluten. Med hem ingår i veckokontrollen av länkar (`tools/check-links.mjs`).
+
+**Säkerhet**
+- Alla länkar går genom `safeUrl()` (bara https/http och sökvägar på webbplatsen; aldrig `javascript:` eller `data:`). Länken till originalet i Vuxna escapas nu.
+- **Content-Security-Policy** som `<meta>` på de tre app-sidorna, med SHA-256 för inline-skripten. `node tools/csp.mjs` skriver den; testerna kör `--check`. **Ändras ett inline-skript i index.html måste `node tools/csp.mjs` köras**, annars stoppar webbläsaren skriptet.
+
+**Tillgänglighet**
+- Läsvyn: fokus flyttas till Stäng-knappen, bakgrunden är `inert` (Tab stannar i läsvyn), och fokus återgår till kortet när läsvyn stängs (även med Bakåt).
+- QR-rutan i Med hem: alltid ljus (skannas bäst), stängs inte av ett tryck utanför, håller skärmen tänd (Screen Wake Lock) och lämnar tillbaka fokus till knappen.
+- Ett tabbstopp per kort för huvudlänken (dubbletterna "Läs här"/"Öppna" nås med mus/touch men inte med Tab).
+
+**Korrekthet**
+- En regel för "Äldre dokument" (`AkTerms.isOldYear` i `search-terms.js`, före 2022) i Vuxna, Barn och `tools/build-seo.mjs`. Död kod för filtren old/fresh borttagen.
+- En delad söklänk (`#q=…`) väntar upp till 2,5 s på PM-texten, så första listan är komplett och inte sorteras om. Sidan ritas inte om innan adressen lästs.
+- Med hem: ny sökning, område eller grupp får en egen historikpost (Bakåt fungerar som i Vuxna).
+
+**Offline och prestanda**
+- `ak_index.json` har `shardHash` (innehållshash per PM-textfil). Appen hämtar `ak_XX.json?v=<hash>` och service workern kopierar oförändrade filer från förra versionens cache. En release som bara ändrar Barn eller Med hem laddar inte längre ner ~3 MB PM-text igen. **Kör `node tools/shard-hashes.mjs` när en ak_XX.json ändrats** (testerna kontrollerar).
+- `ak_LM.json` (1,6 MB, ca 490 kB komprimerat) är stor för att de två läkemedelslistorna (30285, 33518) är långa. Den delas inte nu; med hashningen laddas den bara ner när den ändras.
+
+**Läsvy**
+- "Avsnitt…" hoppar till en rubrik i PM:et (visas när PM:et har minst fyra rubriker), och "Nästa träff ↓" går till nästa sida med sökträff.
+
+**Ej åtgärdat (medvetet)**
+- Cloudflare Web Analytics behålls tills vidare (ingen cookie; används för besöksstatistik). Kan tas bort genom att ta bort `visitor-analytics.js` och domänerna i `tools/csp.mjs`.
+- Internationella riktlinjer i Barn ligger kvar under "Nationellt & övrigt".
+- Större omstrukturering (index.html-skriptet till egen fil, delad kod mellan apparna) är inte gjord.
+
+**Release-ordning nu:** ändra data/kod → `node tools/shard-hashes.mjs` → `node tools/csp.mjs` → `node tools/build-seo.mjs` → `npm test`.
