@@ -1,523 +1,527 @@
 {
   "https://akutkompassen.se/": {
-    "sha": "f82dadf9161316a5",
-    "date": "2026-11-17"
+    "sha": "47bd28cf17b5401b",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/barn/": {
-    "sha": "8ab61a38797f3036",
-    "date": "2026-11-17"
+    "sha": "e785f9c7ddf95e6f",
+    "date": "2026-11-29"
+  },
+  "https://akutkompassen.se/medhem/": {
+    "sha": "fbd24cfe9bb37786",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/om/": {
-    "sha": "98e8abd560a94ac2",
-    "date": "2026-10-17"
+    "sha": "35d568cc1c82d884",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/": {
-    "sha": "f19474da5bde0e1c",
-    "date": "2026-11-17"
+    "sha": "ccbc5b78724afb69",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/89/": {
-    "sha": "8140dd211f3ed652",
-    "date": "2026-10-15"
+    "sha": "ca22c4f77f5d2f0d",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/144/": {
-    "sha": "52c4fa646b031b4b",
-    "date": "2026-10-22"
+    "sha": "e4049e94921226c2",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/147/": {
-    "sha": "2ae3a8d4aafc2ab8",
-    "date": "2026-10-15"
+    "sha": "413ffc4157f617a5",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/149/": {
-    "sha": "c77e19519728705f",
-    "date": "2026-10-15"
+    "sha": "27f473acc48443ee",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/151/": {
-    "sha": "ead9777ff6b23b26",
-    "date": "2026-10-15"
+    "sha": "07a9936c178b9212",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/195/": {
-    "sha": "d8bfe940ff1de34e",
-    "date": "2026-10-15"
+    "sha": "6a8a956c7a7ab1c2",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/257/": {
-    "sha": "979b7aff4f6565d6",
-    "date": "2026-10-15"
+    "sha": "811ff578cff4b3c1",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/368/": {
-    "sha": "789f32bed9f54480",
-    "date": "2026-10-15"
+    "sha": "7c4f6942dc1891d4",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/399/": {
-    "sha": "5373f8de9b1364df",
-    "date": "2026-10-15"
+    "sha": "1107c6c9dfd311eb",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/754/": {
-    "sha": "787abc132a0a799b",
-    "date": "2026-10-22"
+    "sha": "90bb7b3364b76dce",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/1540/": {
-    "sha": "31bf9174f7def32a",
-    "date": "2026-10-15"
+    "sha": "b5fef459f9f786d5",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/1983/": {
-    "sha": "814d2437a3777e66",
-    "date": "2026-11-17"
+    "sha": "1a6b600089c3c2b1",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/2465/": {
-    "sha": "cd80ade8bc3635ea",
-    "date": "2026-10-15"
+    "sha": "91c04c05dd7f7c20",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/2573/": {
-    "sha": "41aaadda1d05cd2c",
-    "date": "2026-10-15"
+    "sha": "7f6bd124b9007790",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/3299/": {
-    "sha": "cd59d8a31aa4f090",
-    "date": "2026-10-15"
+    "sha": "5aadcd20480aaa8f",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/3673/": {
-    "sha": "352bff8098155c18",
-    "date": "2026-10-15"
+    "sha": "4f918c5feee2a0e7",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/3704/": {
-    "sha": "eed9482f646d7ef6",
-    "date": "2026-10-15"
+    "sha": "16726fde92b44d27",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/3741/": {
-    "sha": "a2050e7b1bcf545e",
-    "date": "2026-10-22"
+    "sha": "e98c7ee6f3b7e790",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/3782/": {
-    "sha": "89cb2021bcb01bbc",
-    "date": "2026-10-15"
+    "sha": "1b25419f685739f2",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/4090/": {
-    "sha": "ef47c9eeffd4de96",
-    "date": "2026-10-22"
+    "sha": "a1d4762dfac07d71",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/4375/": {
-    "sha": "790afd9b41f6b5b6",
-    "date": "2026-10-15"
+    "sha": "7798ee2047db072b",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/4424/": {
-    "sha": "0b33b26e3e0240f6",
-    "date": "2026-10-15"
+    "sha": "bd69f0262780a8f8",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/4736/": {
-    "sha": "a5685d6dc429b848",
-    "date": "2026-10-15"
+    "sha": "d941cddddbd53d53",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/4754/": {
-    "sha": "0eee61b35200984b",
-    "date": "2026-10-15"
+    "sha": "989eb9a82eb433b3",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/4909/": {
-    "sha": "44a475cebc400244",
-    "date": "2026-10-15"
+    "sha": "7fc250f468544f66",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/5735/": {
-    "sha": "929981bd7910283d",
-    "date": "2026-10-15"
+    "sha": "d4a083917893d7e7",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/5750/": {
-    "sha": "a6b2bb89a27b6182",
-    "date": "2026-10-15"
+    "sha": "20a90e3be879ca29",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6186/": {
-    "sha": "a041a39dc4838d39",
-    "date": "2026-10-22"
+    "sha": "f6678d814613b814",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6198/": {
-    "sha": "8fb3f35493d877d6",
-    "date": "2026-10-15"
+    "sha": "f6aa3473438ac422",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6210/": {
-    "sha": "41e7aaf6f263d9da",
-    "date": "2026-10-15"
+    "sha": "2e01cc2303ced7eb",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6532/": {
-    "sha": "546df35facea6a35",
-    "date": "2026-10-15"
+    "sha": "39ce5186173f3c79",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6535/": {
-    "sha": "f45aa2f5fd1e5a73",
-    "date": "2026-10-15"
+    "sha": "d5c8734e36d2f58b",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6646/": {
-    "sha": "305cfdab2e3bf54f",
-    "date": "2026-10-22"
+    "sha": "377c7ff8dd0ad1b0",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6660/": {
-    "sha": "9c35a6a8186dcef3",
-    "date": "2026-10-22"
+    "sha": "858a06bd38f13913",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6694/": {
-    "sha": "c4d29aa2959209cc",
-    "date": "2026-10-15"
+    "sha": "3a2c259c76d26d79",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/6816/": {
-    "sha": "144cfcac0a08604a",
-    "date": "2026-10-15"
+    "sha": "45a89840ee9f56ee",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/7738/": {
-    "sha": "4b62b842d196ae42",
-    "date": "2026-10-15"
+    "sha": "c96b3fbbddf6cb08",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/7793/": {
-    "sha": "a418e7af326643da",
-    "date": "2026-10-15"
+    "sha": "e72c5426a4c5e2b7",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/7809/": {
-    "sha": "59505d059d595a27",
-    "date": "2026-10-15"
+    "sha": "d080d78627e5f8e8",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/7884/": {
-    "sha": "7f23aa9a7109fd66",
-    "date": "2026-10-15"
+    "sha": "e6995bd6bf101e0a",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/8474/": {
-    "sha": "28064d5bf5bc1e2f",
-    "date": "2026-10-15"
+    "sha": "6768d9eeec773a6a",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/8930/": {
-    "sha": "9fc0f81db6b1d166",
-    "date": "2026-10-15"
+    "sha": "07f9e1952f01a3f2",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9006/": {
-    "sha": "a896079ff84be7bb",
-    "date": "2026-10-15"
+    "sha": "4b2f0fdcd2cc5bdb",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9027/": {
-    "sha": "baeb61818b4a43b3",
-    "date": "2026-10-15"
+    "sha": "4847116d22425ab9",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9060/": {
-    "sha": "05dfdd806eed1417",
-    "date": "2026-10-15"
+    "sha": "1d69e8eb0c297744",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9109/": {
-    "sha": "18aa9d1e255f4992",
-    "date": "2026-10-15"
+    "sha": "7c203df9b4501330",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9227/": {
-    "sha": "30dbb49dbba25257",
-    "date": "2026-10-22"
+    "sha": "d918a24b1ac37ac4",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9314/": {
-    "sha": "098d0edc47e210d2",
-    "date": "2026-10-15"
+    "sha": "f250fd2f12441d44",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9441/": {
-    "sha": "ff9196a84e02040c",
-    "date": "2026-10-22"
+    "sha": "5a0920ff6af99df3",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9591/": {
-    "sha": "ed8675018cedfec1",
-    "date": "2026-10-15"
+    "sha": "8010e909522b4139",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9592/": {
-    "sha": "ccc574d82c250890",
-    "date": "2026-10-15"
+    "sha": "ec1279ddaf45ba46",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9633/": {
-    "sha": "2cef2dfd3f04a902",
-    "date": "2026-10-15"
+    "sha": "34548ee622c94332",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/9680/": {
-    "sha": "0c3751c9c3061776",
-    "date": "2026-10-15"
+    "sha": "4e2a8f498a62f842",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/10049/": {
-    "sha": "7a31a8dfde9f1524",
-    "date": "2026-10-15"
+    "sha": "06accc2b920a191c",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/10383/": {
-    "sha": "3f86fec1a6cec8eb",
-    "date": "2026-10-22"
+    "sha": "77464b09b78614c2",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/10427/": {
-    "sha": "0a4ccf165fece7dd",
-    "date": "2026-10-15"
+    "sha": "4bf660fc8372a988",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/11203/": {
-    "sha": "01e5e126fd3e6161",
-    "date": "2026-11-17"
+    "sha": "321f58873dcb0981",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/11265/": {
-    "sha": "e5b92ef9ef924c60",
-    "date": "2026-10-22"
+    "sha": "39e2ef7625e98ea7",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/11462/": {
-    "sha": "0877ab455f53ceaa",
-    "date": "2026-10-15"
+    "sha": "1debb3333287445a",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/12696/": {
-    "sha": "0c55c0b185332f59",
-    "date": "2026-10-15"
+    "sha": "ae6989f170c057a3",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/13005/": {
-    "sha": "c06a5fddae047b3e",
-    "date": "2026-10-15"
+    "sha": "af14297fbd868747",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/13445/": {
-    "sha": "258dce8805a68856",
-    "date": "2026-10-15"
+    "sha": "2d0f05693a8f4ddf",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/13556/": {
-    "sha": "d240ebdf514008f2",
-    "date": "2026-10-15"
+    "sha": "6a568b2982c81525",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/14513/": {
-    "sha": "9faf4c245511eac2",
-    "date": "2026-10-22"
+    "sha": "58b157e1ea463862",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/14742/": {
-    "sha": "731a1276c77f5217",
-    "date": "2026-10-15"
+    "sha": "bacf2ab34a12b98f",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/15283/": {
-    "sha": "65953e4ad0b21cac",
-    "date": "2026-11-17"
+    "sha": "88d33038edb5a7c4",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/15982/": {
-    "sha": "67478a8ef2aacc36",
-    "date": "2026-10-15"
+    "sha": "be83eeb9d944cff4",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/16951/": {
-    "sha": "eabb38b7c4609bf2",
-    "date": "2026-10-15"
+    "sha": "eebf9278697ed39a",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/16952/": {
-    "sha": "98b106f3138cb4cc",
-    "date": "2026-10-15"
+    "sha": "54bd24775b5b9401",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/16953/": {
-    "sha": "5f5c5230834a233e",
-    "date": "2026-10-15"
+    "sha": "08f8f44184de2a3b",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/16954/": {
-    "sha": "3cb454c4b431f808",
-    "date": "2026-10-15"
+    "sha": "a57b9fc072957650",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/16955/": {
-    "sha": "f190ee863cb5fc36",
-    "date": "2026-10-15"
+    "sha": "4ca4ffd2ef0d92f6",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/16963/": {
-    "sha": "c3c814cb04af6aef",
-    "date": "2026-10-15"
+    "sha": "086961bc6c3f4589",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/17700/": {
-    "sha": "1538781aacb847ec",
-    "date": "2026-10-15"
+    "sha": "c66c7bebcfb9be30",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/17927/": {
-    "sha": "6b49d492cdeda533",
-    "date": "2026-10-15"
+    "sha": "0cee32c727e69d10",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/18057/": {
-    "sha": "bbc43dd706c9f58f",
-    "date": "2026-10-15"
+    "sha": "9fcc1b82177f7e63",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/18312/": {
-    "sha": "3a483d182a1987ef",
-    "date": "2026-10-22"
+    "sha": "8cbefdb148c81bf7",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/18672/": {
-    "sha": "392f154b0a0b2cde",
-    "date": "2026-11-12"
+    "sha": "2ae1077282cf4cc8",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/18749/": {
-    "sha": "e7a277a35f32b6e1",
-    "date": "2026-10-15"
+    "sha": "71709684cf877ef9",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/19603/": {
-    "sha": "db3e77bbd8ecfa72",
-    "date": "2026-10-15"
+    "sha": "cb26dbeb188115ba",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/20147/": {
-    "sha": "b7357428611a6601",
-    "date": "2026-10-15"
+    "sha": "fa4cd971d296f947",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/20265/": {
-    "sha": "d83b1c3d8fe47369",
-    "date": "2026-10-15"
+    "sha": "77cf73394246ecd7",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/20808/": {
-    "sha": "91e28c205cfdbbe6",
-    "date": "2026-10-15"
+    "sha": "0d58e0f8eb97c463",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/21087/": {
-    "sha": "f15e4cc70cb5347e",
-    "date": "2026-10-15"
+    "sha": "b4236881ba48dd22",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/21234/": {
-    "sha": "6e15098992c162c0",
-    "date": "2026-10-15"
+    "sha": "fa61cfc96d4974a1",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/21976/": {
-    "sha": "bc03305771d0c119",
-    "date": "2026-10-22"
+    "sha": "d07e007634f04210",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/22673/": {
-    "sha": "6513ad3047ad1bb6",
-    "date": "2026-10-15"
+    "sha": "b1efab1f9439676c",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/22759/": {
-    "sha": "0bc3d3c141bad488",
-    "date": "2026-10-15"
+    "sha": "79149ee7100988be",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/23121/": {
-    "sha": "c79929e0484ab155",
-    "date": "2026-10-15"
+    "sha": "70cf37f11c3ab581",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/23134/": {
-    "sha": "dac071694a04a83e",
-    "date": "2026-10-15"
+    "sha": "627268247fe5b14a",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/24822/": {
-    "sha": "6ae3c930238184c9",
-    "date": "2026-11-17"
+    "sha": "648301a92909ce3d",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/25324/": {
-    "sha": "52cd73142b550d34",
-    "date": "2026-10-15"
+    "sha": "884574199543efb6",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/26368/": {
-    "sha": "b340e9a62a14ca08",
-    "date": "2026-10-22"
+    "sha": "77b14a4553901e03",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/26440/": {
-    "sha": "7f6ea3ff0675e707",
-    "date": "2026-10-15"
+    "sha": "3df031bb061269e5",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/27904/": {
-    "sha": "f4ac36cfcd4ac62b",
-    "date": "2026-10-15"
+    "sha": "00b0f122597b2575",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/27941/": {
-    "sha": "5e317d8253089e01",
-    "date": "2026-10-15"
+    "sha": "176c34adc850034b",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/28509/": {
-    "sha": "0c0bae5bd2c9a791",
-    "date": "2026-10-15"
+    "sha": "0369eaf3c005f60a",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/28778/": {
-    "sha": "0390d2b86ecc0b61",
-    "date": "2026-11-17"
+    "sha": "88774b8e98df8f01",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/29001/": {
-    "sha": "5e85a9807be3730f",
-    "date": "2026-10-15"
+    "sha": "766938d2a685cefb",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/29090/": {
-    "sha": "e308588bbf94ad26",
-    "date": "2026-10-15"
+    "sha": "be4d1c63a240f68e",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/29101/": {
-    "sha": "978dc47acfc1aadc",
-    "date": "2026-10-15"
+    "sha": "de214ec17f9c3178",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/29288/": {
-    "sha": "5a43328b8b834182",
-    "date": "2026-10-15"
+    "sha": "614ca1627d9cce4b",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/29853/": {
-    "sha": "1bb46d5b8ea3477f",
-    "date": "2026-10-15"
+    "sha": "d1b025d855b1e2b2",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/30285/": {
-    "sha": "cf397b90238397b2",
-    "date": "2026-11-17"
+    "sha": "66eb4c6a0e2cabb7",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/30667/": {
-    "sha": "e9dea07a34dac85c",
-    "date": "2026-10-15"
+    "sha": "8acb298a5406eeae",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/31970/": {
-    "sha": "a2f3dc007f76f769",
-    "date": "2026-10-15"
+    "sha": "492a84ea6eb70064",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/33518/": {
-    "sha": "71458c38cf824344",
-    "date": "2026-11-17"
+    "sha": "ccc779188e9f9a1b",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/33594/": {
-    "sha": "7ea3b61022341a03",
-    "date": "2026-10-15"
+    "sha": "f4a2c7be6fb1a7b4",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/33672/": {
-    "sha": "c2e89514fac9ad61",
-    "date": "2026-10-15"
+    "sha": "4f550acf975f231f",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/33933/": {
-    "sha": "144301eab399da54",
-    "date": "2026-10-15"
+    "sha": "4b46401d04ed471e",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/34176/": {
-    "sha": "dfe1828dda8c7480",
-    "date": "2026-10-22"
+    "sha": "8c82adf91aebb632",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/36916/": {
-    "sha": "2fecc6e128dd013a",
-    "date": "2026-10-15"
+    "sha": "4b93f286d422be1e",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/42810/": {
-    "sha": "7888e542b045c7fe",
-    "date": "2026-10-15"
+    "sha": "b53a3f369d6d4ecb",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/42878/": {
-    "sha": "e90fd43dd5fb2b54",
-    "date": "2026-10-15"
+    "sha": "ae4d6140ad34fb66",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/42914/": {
-    "sha": "8ab6fdccf7885d8a",
-    "date": "2026-10-15"
+    "sha": "1506c4c174233fe3",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/43321/": {
-    "sha": "c3a4e3ebb9a1baae",
-    "date": "2026-11-17"
+    "sha": "3c03cf3087de6883",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/44223/": {
-    "sha": "d394e610670e63dd",
-    "date": "2026-10-15"
+    "sha": "1608575a74707476",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/44496/": {
-    "sha": "455655c66ba021a2",
-    "date": "2026-10-15"
+    "sha": "acf52166214eccb8",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/46930/": {
-    "sha": "61d4aad180f4b695",
-    "date": "2026-10-15"
+    "sha": "02109fa3c631013c",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/57925/": {
-    "sha": "9484b422a910da63",
-    "date": "2026-10-15"
+    "sha": "893276ec602cdf75",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/58015/": {
-    "sha": "12914a71b58fb0b3",
-    "date": "2026-10-15"
+    "sha": "ceadc0acf579793d",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/60262/": {
-    "sha": "02a79c6a7b48a8c4",
-    "date": "2026-10-15"
+    "sha": "470492ebb5459e08",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/60791/": {
-    "sha": "9e76fd163c9c65a4",
-    "date": "2026-10-15"
+    "sha": "621f40e18a18b3e5",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/61262/": {
-    "sha": "7cfd7a1137e58cc9",
-    "date": "2026-10-15"
+    "sha": "f24f829b011aee5f",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/akm-adrenalin/": {
-    "sha": "02321f63b02c4bfe",
-    "date": "2026-11-17"
+    "sha": "5a5f7754daa62d4f",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/akm-noradrenalin/": {
-    "sha": "64d05c6f3ce88a26",
-    "date": "2026-11-17"
+    "sha": "7a51aaa4bad8e36f",
+    "date": "2026-11-29"
   },
   "https://akutkompassen.se/akutversioner/akut-brostsmarta.pdf": {
     "sha": "f31db202aa7c903b",

@@ -356,3 +356,19 @@ Texten är hämtad ur dagens PDF med ett nytt skript, `tools/pm-text.py` (pdftoh
 - `tracking/documents.json` saknade 55 dokument och innehöll 11 borttagna. Listan byggs nu ur båda katalogerna. Popularitetsräknaren räknar de nya först när Cloudflare-workern har driftsatts på nytt.
 
 Sökfrågorna i `tests/search-queries.json` är justerade för borttagna och nya dokument (fortfarande 142).
+
+## Med hem 29 november 2026 (ak-v10s64-medhem)
+
+Ny tredje sektion bredvid Vuxna och Barn: **Med hem** (`/medhem/`) – länkar till patientinformation att ge med hem efter akutbesöket.
+
+- **Endast länkar.** Inga kopior lagras; allt öppnas hos utgivaren. 1177-länkar går till Uppsala län-versionen.
+- **44 länkar** i 8 områden (hjärta & kärl, lungor, neurologi & huvud, buk & urinvägar, förgiftning & läkemedel, skador & frakturer, barn – huvudskada, söka vård), märkta Vuxna, Barn eller båda. Alla kontrollerade 2026-11-29.
+- **QR-kod** per länk (dialogruta som patienten skannar), samt "Kopiera länk". QR skapas i webbläsaren med `medhem/qrcode.js` (qrcode-generator 1.4.4, Kazuhiko Arase, MIT).
+- Filer: `medhem/index.html`, `medhem/app.js`, `medhem/medhem.css`, `medhem/data.json`, `medhem/qrcode.js`.
+- "Med hem" i navigeringen på startsidan, Barn, Om och alla PM-sidor (`tools/build-seo.mjs`); `/medhem/` i sitemap.
+- Service worker: Med hem sparas för offline, och okända adresser under `/medhem/` öppnar Med hem.
+- Tester: `tests/medhem.test.cjs` (data, navigering, rendering, filter, sök, QR); `tests/offline.test.cjs` utökat.
+
+**Lägga till en länk:** ny post i `medhem/data.json` (`id`, `title`, `area`, `group` = vuxen/barn/alla, `url`, `publisher`, `format`, `scope`, `checked`, `keywords`), kör `node tools/build-seo.mjs` och `npm test`.
+
+Saknas fortfarande: en svensk patientlapp för "bröstsmärta – hjärtinfarkt uteslutet" och "buksmärta utan säker diagnos".

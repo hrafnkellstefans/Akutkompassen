@@ -80,12 +80,13 @@ test('The release name is the same in sw.js, both pages and the data index', () 
   assert.equal(index.v, v);
   assert.ok(read('index.html').includes(`data-v="${v}"`));
   assert.ok(read('barn/index.html').includes(`data-v="${v}"`));
+  assert.ok(read('medhem/index.html').includes(`data-v="${v}"`));
 });
 
 test('Everything the pages load from this site is in the offline shell, and every shell file exists', () => {
   const {SHELL} = worker();
   const shell = new Set(SHELL.map(s => new URL(s, ORIGIN + '/').pathname));
-  for (const page of ['index.html', 'barn/index.html', 'statistik.html']) {
+  for (const page of ['index.html', 'barn/index.html', 'medhem/index.html', 'statistik.html']) {
     const html = read(page), base = ORIGIN + '/' + page;
     const refs = [...html.matchAll(/<(?:script[^>]*\bsrc|link[^>]*\bhref)="([^"]+)"/g)].map(m => m[1]);
     for (const ref of refs) {
@@ -121,7 +122,7 @@ test('A new release waits for "Uppdatera" (or the next start) instead of switchi
 });
 
 test('Saved files are used before the network; offline, page addresses open the start page', async () => {
-  const w = worker({saved: {'/index.html': 'ADULT', '/barn/index.html': 'BARN', '/shared.css': 'CSS', '/ak_TRA.json': '{"docs":{}}'}});
+  const w = worker({saved: {'/index.html': 'ADULT', '/barn/index.html': 'BARN', '/medhem/index.html': 'MEDHEM', '/shared.css': 'CSS', '/ak_TRA.json': '{"docs":{}}'}});
   assert.equal((await w.get('/shared.css?v=x')).body, 'CSS');
   assert.equal((await w.get('/ak_TRA.json?v=x')).body, '{"docs":{}}');
   assert.equal(w.log.network.length, 0, 'saved files must not wait for the network');
@@ -132,6 +133,7 @@ test('Saved files are used before the network; offline, page addresses open the 
   w.setOnline(false);
   assert.equal((await w.get('/okand-sida', 'navigate')).body, 'ADULT');
   assert.equal((await w.get('/barn/okand', 'navigate')).body, 'BARN');
+  assert.equal((await w.get('/medhem/okand', 'navigate')).body, 'MEDHEM');
   // A page in a folder of its own would load the start page's files from that folder: go to the start page.
   for (const [address, target] of [['/akutloggen/', '/'], ['/akutloggen/index.html', '/'], ['/barn/okand/', '/barn/']]) {
     const res = await w.get(address, 'navigate');

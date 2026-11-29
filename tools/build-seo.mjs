@@ -182,7 +182,7 @@ ${jsonLd(ld)}
 </head>
 <body>`;
 }
-const siteHead = current => `<header class="site-head"><div class="top"><a class="brand" href="/"><img src="/logo-v2.png" alt="" width="48" height="48"><span>Akutkompassen<span class="brand-sub">Kunskapsstöd för akutsjukvård</span></span></a><nav aria-label="Välj kunskapsstöd"><a href="/"${current === 'vuxna' ? ' aria-current="true"' : ''}>Vuxna</a><a href="/barn/">Barn</a></nav></div></header>`;
+const siteHead = current => `<header class="site-head"><div class="top"><a class="brand" href="/"><img src="/logo-v2.png" alt="" width="48" height="48"><span>Akutkompassen<span class="brand-sub">Kunskapsstöd för akutsjukvård</span></span></a><nav aria-label="Välj kunskapsstöd"><a href="/"${current === 'vuxna' ? ' aria-current="true"' : ''}>Vuxna</a><a href="/barn/">Barn</a><a href="/medhem/">Med hem</a></nav></div></header>`;
 // The feedback address is added by script, as in the app (popularity-config.js), so it is not in the
 // page text that search engines and address collectors read. A table that is wider than the screen
 // gets a keyboard stop and a name, so it can be scrolled without a mouse.
@@ -313,6 +313,7 @@ const content = html => html.replace(/\/pm\/pm\.css\?h=[0-9a-f]+/, '').replace(/
 const sources = [
   [`${SITE}/`, () => sha(unversioned(read('index.html')), unversioned(read('ak_index.json')))],
   [`${SITE}/barn/`, () => sha(unversioned(read('barn/index.html')), read('barn/data.json'), unversioned(read('barn/app.js')))],
+  [`${SITE}/medhem/`, () => sha(unversioned(read('medhem/index.html')), read('medhem/data.json'), unversioned(read('medhem/app.js')))],
   [`${SITE}/om/`, () => sha(unversioned(read('om/index.html')))],
   [`${SITE}/pm/`, () => sha(content(out.get('pm/index.html')))],
   ...[...PAGES].sort((a, b) => collator.compare(a.id, b.id)).map(d => [`${SITE}/pm/${d.id}/`, () => sha(content(out.get(`pm/${d.id}/index.html`)))]),

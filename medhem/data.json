@@ -1,0 +1,746 @@
+{
+ "updated": "2026-11-29",
+ "areas": {
+  "hjarta": "Hjärta & kärl",
+  "lunga": "Lungor",
+  "neuro": "Neurologi & huvud",
+  "buk": "Buk & urinvägar",
+  "tox": "Förgiftning & läkemedel",
+  "trauma": "Skador & frakturer",
+  "barn": "Barn – huvudskada",
+  "allmant": "Söka vård"
+ },
+ "docs": [
+  {
+   "id": "sls-formaksflimmer",
+   "title": "Förmaksflimmer – patientinformation",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://forening.sls.se/media/usalqsvk/patientinformation-om-formaksflimmer.pdf",
+   "publisher": "Svenska Kardiologföreningen, HjärtRytmGruppen",
+   "format": "PDF",
+   "scope": "Vad förmaksflimmer är, symtom och behandling.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "flimmer",
+    "arytmi",
+    "hjärtklappning",
+    "af"
+   ]
+  },
+  {
+   "id": "sls-blodfortunnande",
+   "title": "Blodförtunnande behandling vid förmaksflimmer",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://forening.sls.se/media/4pdfq1m0/patientinformation-om-blodfortunnande-behandling-vid-formaksflimmer.pdf",
+   "publisher": "Svenska Kardiologföreningen, HjärtRytmGruppen",
+   "format": "PDF",
+   "scope": "Varför och hur man behandlas med blodförtunnande vid förmaksflimmer.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "noak",
+    "doak",
+    "antikoagulantia",
+    "waran",
+    "apixaban",
+    "flimmer"
+   ]
+  },
+  {
+   "id": "sls-konvertering",
+   "title": "Konvertering vid förmaksflimmer",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://forening.sls.se/media/fdbml2qs/patientinformation-om-konvertering-vid-formaksflimmer.pdf",
+   "publisher": "Svenska Kardiologföreningen, HjärtRytmGruppen",
+   "format": "PDF",
+   "scope": "Inför och efter elkonvertering.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "elkonvertering",
+    "flimmer",
+    "dc-konvertering"
+   ]
+  },
+  {
+   "id": "orebro-formaksflimmer",
+   "title": "Förmaksflimmer – råd och när du ska höra av dig",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://vardgivare.regionorebrolan.se/siteassets/media/primarvard-riktlinjer---vardpraxis/formaksflimmer---patientinformation.pdf",
+   "publisher": "Region Örebro län",
+   "format": "PDF",
+   "scope": "Kort patientblad om förmaksflimmer.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "flimmer",
+    "arytmi"
+   ]
+  },
+  {
+   "id": "1177-formaksflimmer",
+   "title": "Förmaksflimmer",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarta-och-blodkarl/hjartrytm/formaksflimmer/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och när du ska söka vård.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "flimmer",
+    "arytmi",
+    "hjärtklappning"
+   ]
+  },
+  {
+   "id": "karolinska-blodproppar",
+   "title": "Blodpropp i ben och lunga",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.karolinska.se/globalassets/global/1-teman/tema-cancer/hematologi/blodproppar_korr3.pdf",
+   "publisher": "Koagulationsmottagningarna, Karolinska Universitetssjukhuset",
+   "format": "PDF",
+   "scope": "Om venös trombos och lungemboli och behandlingen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "dvt",
+    "lungemboli",
+    "trombos",
+    "propp",
+    "antikoagulantia"
+   ]
+  },
+  {
+   "id": "1177-lungemboli",
+   "title": "Blodpropp i lungan",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarta-och-blodkarl/blodkarl/blodpropp-i-lungan/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "lungemboli",
+    "propp",
+    "andnöd"
+   ]
+  },
+  {
+   "id": "1177-dvt",
+   "title": "Blodpropp i benet",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarta-och-blodkarl/blodkarl/blodpropp-i-benet/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "dvt",
+    "trombos",
+    "propp",
+    "svullet ben"
+   ]
+  },
+  {
+   "id": "1177-blodfortunnande",
+   "title": "Blodförtunnande läkemedel",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/undersokning-behandling/behandling-med-lakemedel/lakemedel-utifran-diagnos/blodfortunnande-lakemedel/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Om blodförtunnande läkemedel och vad man ska tänka på.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "antikoagulantia",
+    "noak",
+    "waran",
+    "blödning"
+   ]
+  },
+  {
+   "id": "1177-brostsmarta",
+   "title": "Ont i bröstet",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarta-och-blodkarl/ont-i-brostet/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Orsaker till bröstsmärta och när du ska söka vård.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "bröstsmärta",
+    "hjärtinfarkt",
+    "kärlkramp",
+    "acs"
+   ]
+  },
+  {
+   "id": "1177-hjartsvikt",
+   "title": "Hjärtsvikt",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarta-och-blodkarl/hjartbesvar-och-hjartfel/hjartsvikt/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, egenvård och behandling.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "svikt",
+    "andnöd",
+    "ödem",
+    "vätska"
+   ]
+  },
+  {
+   "id": "1177-hypertoni",
+   "title": "Högt blodtryck",
+   "area": "hjarta",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarta-och-blodkarl/blodtryck/hogt-blodtryck/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Om högt blodtryck och uppföljning.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "hypertoni",
+    "blodtryck"
+   ]
+  },
+  {
+   "id": "nkk-kol-plan",
+   "title": "KOL – Min behandlingsplan",
+   "area": "lunga",
+   "group": "vuxen",
+   "url": "https://vardpersonal.1177.se/globalassets/nkk/nationell/media/dokument/kunskapsstod/bilagor-kliniska-kunskapsstod/kroniskt-obstruktiv-lungsjukdom-kol/kol-min-behandlingsplan.pdf",
+   "publisher": "Nationellt kliniskt kunskapsstöd",
+   "format": "PDF",
+   "scope": "Egen behandlingsplan att fylla i, med råd vid försämring.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "kol",
+    "exacerbation",
+    "försämring",
+    "inhalator"
+   ]
+  },
+  {
+   "id": "1177-kol",
+   "title": "KOL – kroniskt obstruktiv lungsjukdom",
+   "area": "lunga",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/lungor-och-luftvagar/andningssvarigheter-och-andningsuppehall/om-kol/kol--kroniskt-obstruktiv-lungsjukdom/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och vad du kan göra själv.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "kol",
+    "andnöd"
+   ]
+  },
+  {
+   "id": "1177-pneumoni",
+   "title": "Lunginflammation",
+   "area": "lunga",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/lungor-och-luftvagar/inflammation-och-infektion-ilungor-och-luftror/lunginflammation/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "pneumoni",
+    "feber",
+    "hosta",
+    "antibiotika"
+   ]
+  },
+  {
+   "id": "1177-astma",
+   "title": "Astma",
+   "area": "lunga",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/lungor-och-luftvagar/andningssvarigheter-och-andningsuppehall/astma/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och vad du gör vid försämring.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "astma",
+    "andnöd",
+    "inhalator"
+   ]
+  },
+  {
+   "id": "1177-svimning",
+   "title": "Svimning",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarna-och-nerver/yrsel-svimning-och-kramper/svimning/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Orsaker till svimning och när du ska söka vård.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "synkope",
+    "svimma",
+    "medvetslös"
+   ]
+  },
+  {
+   "id": "1177-stroke",
+   "title": "Stroke och TIA",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarna-och-nerver/stroke-och-blodkarl-i-hjarnan/stroke/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom (AKUT-testet), TIA och när du ska ringa 112.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "tia",
+    "stroke",
+    "akut-testet",
+    "förlamning",
+    "talsvårigheter"
+   ]
+  },
+  {
+   "id": "1177-epilepsi",
+   "title": "Epilepsi",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarna-och-nerver/yrsel-svimning-och-kramper/epilepsi/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Om epilepsi och epileptiska anfall.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "kramp",
+    "anfall",
+    "första anfall"
+   ]
+  },
+  {
+   "id": "1177-epilepsi-leva",
+   "title": "Att leva med epilepsi (bl.a. körkort)",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarna-och-nerver/yrsel-svimning-och-kramper/att-leva-med-epilepsi/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Vardagsråd, bland annat om körkort efter anfall.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "körkort",
+    "kramp",
+    "anfall",
+    "bilkörning"
+   ]
+  },
+  {
+   "id": "1177-kristallsjuka",
+   "title": "Kristallsjuka – godartad lägesyrsel",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/oron-nasa-och-hals/oron-och-balans/kristallsjuka--godartad-lagesyrsel/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Om kristallsjuka och behandling.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "yrsel",
+    "bppv",
+    "lägesyrsel"
+   ]
+  },
+  {
+   "id": "1177-kristallsjuka-ovningar",
+   "title": "Övningar vid kristallsjuka",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/oron-nasa-och-hals/oron-och-balans/ovningar-vid-godartad-lagesyrsel/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Övningar att göra hemma.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "yrsel",
+    "bppv",
+    "övningar",
+    "brandt-daroff"
+   ]
+  },
+  {
+   "id": "1177-huvudvark",
+   "title": "Huvudvärk hos vuxna",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarna-och-nerver/huvudvark-och-migran/huvudvark-hos-vuxna/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Orsaker, egenvård och när du ska söka vård.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "huvudvärk",
+    "spänningshuvudvärk"
+   ]
+  },
+  {
+   "id": "1177-migran",
+   "title": "Migrän",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/hjarna-och-nerver/huvudvark-och-migran/migran/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och egenvård.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "migrän",
+    "huvudvärk"
+   ]
+  },
+  {
+   "id": "ks-skallskada-vuxen",
+   "title": "Skallskada – meddelande vid hemgång",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://kunskapsstodforvardgivare.se/download/18.5f71d36417dc25fee1837aa4/1644387461975/Utskriftsmeddelande%20till%20patienter%20(TBI)%20.pdf",
+   "publisher": "Kunskapsstöd för vårdgivare",
+   "format": "PDF",
+   "scope": "Råd efter lätt skallskada och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "skalltrauma",
+    "hjärnskakning",
+    "huvudskada",
+    "commotio",
+    "tbi"
+   ]
+  },
+  {
+   "id": "1177-hjarnskakning",
+   "title": "Hjärnskakning",
+   "area": "neuro",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/olyckor--skador/skador-pa-huvud-och-ogon/hjarnskakning/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, återhämtning och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "hjärnskakning",
+    "skalltrauma",
+    "commotio"
+   ]
+  },
+  {
+   "id": "1177-njursten",
+   "title": "Njursten",
+   "area": "buk",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/njurar-och-urinvagar/njursten/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, smärtlindring och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "njursten",
+    "uretärsten",
+    "njurstensanfall",
+    "flanksmärta"
+   ]
+  },
+  {
+   "id": "1177-buksmarta",
+   "title": "Ont i magen hos vuxna",
+   "area": "buk",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/mage-och-tarm/magsack-och-matstrupe/ont-i-magen-hos-vuxna/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Orsaker och när du ska söka vård.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "buksmärta",
+    "magont",
+    "ont i magen"
+   ]
+  },
+  {
+   "id": "1177-divertikulit",
+   "title": "Inflammerade tarmfickor (divertikulit)",
+   "area": "buk",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/mage-och-tarm/tarmbesvar/inflammerade-tarmfickor/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "divertikulit",
+    "tarmfickor",
+    "buksmärta"
+   ]
+  },
+  {
+   "id": "1177-gallsten",
+   "title": "Gallsten",
+   "area": "buk",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/mage-och-tarm/lever-galla-och-bukspottkortel/gallsten/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Symtom, behandling och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "gallsten",
+    "gallstensanfall",
+    "kolecystit"
+   ]
+  },
+  {
+   "id": "1177-uvi-kvinna",
+   "title": "Urinvägsinfektion hos kvinnor (även njurbäckeninflammation)",
+   "area": "buk",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/njurar-och-urinvagar/infektioner-i-njurar-och-urinvagar/urinvagsinfektion-hos-kvinnor/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Blåskatarr och njurbäckeninflammation – symtom och behandling.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "uvi",
+    "pyelonefrit",
+    "njurbäckeninflammation",
+    "cystit"
+   ]
+  },
+  {
+   "id": "1177-uvi-man",
+   "title": "Urinvägsinfektion hos män (även njurbäckeninflammation)",
+   "area": "buk",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/sjukdomar--besvar/njurar-och-urinvagar/infektioner-i-njurar-och-urinvagar/urinvagsinfektion-hos-man/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Urinvägsinfektion och njurbäckeninflammation hos män.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "uvi",
+    "pyelonefrit",
+    "njurbäckeninflammation",
+    "prostatit"
+   ]
+  },
+  {
+   "id": "1177-forgiftning",
+   "title": "Förgiftning",
+   "area": "tox",
+   "group": "alla",
+   "url": "https://www.1177.se/Uppsala-lan/olyckor--skador/akuta-rad---forsta-hjalpen/forgiftning/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Vad du gör vid förgiftning. Giftinformationscentralen 010-456 67 00.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "förgiftning",
+    "gic",
+    "giftinformation",
+    "intox",
+    "överdos"
+   ]
+  },
+  {
+   "id": "1177-lakemedel-alkohol",
+   "title": "Läkemedel och alkohol",
+   "area": "tox",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/undersokning-behandling/behandling-med-lakemedel/rad-om-lakemedel/lakemedel-och-alkohol/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Hur alkohol påverkar läkemedel.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "alkohol",
+    "läkemedel",
+    "interaktion"
+   ]
+  },
+  {
+   "id": "1177-revbensbrott",
+   "title": "Revbensbrott",
+   "area": "trauma",
+   "group": "vuxen",
+   "url": "https://www.1177.se/Uppsala-lan/olyckor--skador/skador-pa-overkropp-och-hofter/revbensbrott/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Smärtlindring, andning och när du ska söka vård igen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "revben",
+    "revbensfraktur",
+    "thoraxtrauma",
+    "fraktur"
+   ]
+  },
+  {
+   "id": "1177-fotled",
+   "title": "Skador på fotleden",
+   "area": "trauma",
+   "group": "alla",
+   "url": "https://www.1177.se/Uppsala-lan/olyckor--skador/skador-pa-hander-och-fotter/skador-pa-fotleden/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Stukning och fraktur i fotleden, barn och vuxna.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "fotled",
+    "stukning",
+    "distorsion",
+    "fraktur",
+    "vrickning"
+   ]
+  },
+  {
+   "id": "1177-gips",
+   "title": "Att bli gipsad",
+   "area": "trauma",
+   "group": "alla",
+   "url": "https://www.1177.se/Uppsala-lan/undersokning-behandling/fler-behandlingar/att-bli-gipsad/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Råd när du har gips och när du ska höra av dig.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "gips",
+    "fraktur",
+    "skena"
+   ]
+  },
+  {
+   "id": "kalmar-fingerfraktur",
+   "title": "Fingerfraktur",
+   "area": "trauma",
+   "group": "alla",
+   "url": "https://vardgivare.regionkalmar.se/globalassets/vard-och-behandling/rehabilitering-och-habilitering/rehabilitering/riktlinjer/patientinformation-fingerfraktur-regionbroschyr-2020.pdf",
+   "publisher": "Region Kalmar län, Region Östergötland, Region Jönköpings län",
+   "format": "PDF",
+   "scope": "Råd och övningar efter fingerfraktur.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "finger",
+    "fraktur",
+    "hand",
+    "övningar"
+   ]
+  },
+  {
+   "id": "norrbotten-gips",
+   "title": "Gips eller plastbandage (även finska och engelska)",
+   "area": "trauma",
+   "group": "alla",
+   "url": "https://vis.norrbotten.se/docredir?docid=VARD-5-8226",
+   "publisher": "Region Norrbotten, ortopedi",
+   "format": "Dokument",
+   "scope": "Råd vid gips eller plastbandage.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "gips",
+    "plastbandage",
+    "fraktur"
+   ]
+  },
+  {
+   "id": "1177-barn-huvud",
+   "title": "När barn slår i huvudet",
+   "area": "barn",
+   "group": "barn",
+   "url": "https://www.1177.se/Uppsala-lan/olyckor--skador/skador-pa-huvud-och-ogon/nar-barn-slar-i-huvudet/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Vad du ska hålla koll på och när du ska söka vård.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "skalltrauma",
+    "barn",
+    "huvudskada",
+    "hjärnskakning"
+   ]
+  },
+  {
+   "id": "jh-hjarnskakning-barn",
+   "title": "Hjärnskakning – information till barn och föräldrar",
+   "area": "barn",
+   "group": "barn",
+   "url": "https://gamla.regionjh.se/download/18.5d8827a158da94a9fe7baeb/1484030962890/Information%20om%20hj%C3%A4rnskakning.pdf",
+   "publisher": "Region Jämtland Härjedalen",
+   "format": "PDF",
+   "scope": "Råd efter hjärnskakning hos barn och ungdomar.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "hjärnskakning",
+    "barn",
+    "skalltrauma",
+    "commotio"
+   ]
+  },
+  {
+   "id": "jh-skola",
+   "title": "Hjärnskakning – åter till skolan",
+   "area": "barn",
+   "group": "barn",
+   "url": "https://www.regionjh.se/download/18.5d8827a158da94a9fe7baea/1484030962621/Hj%C3%A4rnskakning%20%C3%85ter%20till%20skola.pdf",
+   "publisher": "Region Jämtland Härjedalen",
+   "format": "PDF",
+   "scope": "Stegvis återgång till skola efter hjärnskakning.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "hjärnskakning",
+    "skola",
+    "barn",
+    "återgång"
+   ]
+  },
+  {
+   "id": "og-nar-akut",
+   "title": "När är det akut?",
+   "area": "allmant",
+   "group": "alla",
+   "url": "https://vardgivare.regionostergotland.se/download/18.484476ab19cff30e6bf1a09/1774259577288/N%C3%A4r%20%C3%A4r%20det%20akut.pdf",
+   "publisher": "Region Östergötland",
+   "format": "PDF",
+   "scope": "När du ska söka akut, ringa 1177 eller vända dig till vårdcentralen.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "akut",
+    "1177",
+    "vårdcentral",
+    "söka vård"
+   ]
+  },
+  {
+   "id": "1177-akuten-uppsala",
+   "title": "Akutmottagningen – när det är fara för livet",
+   "area": "allmant",
+   "group": "alla",
+   "url": "https://www.1177.se/Uppsala-lan/sa-fungerar-varden/varden-i-uppsala-lan/akutmottagningen-nar-det-ar-fara-for-liv/",
+   "publisher": "1177 (Uppsala län)",
+   "format": "Webbsida",
+   "scope": "Akutmottagningarna i Uppsala län och när du ska söka dit.",
+   "checked": "2026-11-29",
+   "keywords": [
+    "akutmottagning",
+    "akademiska",
+    "enköping",
+    "söka vård"
+   ]
+  }
+ ]
+}
