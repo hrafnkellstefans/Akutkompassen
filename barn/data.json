@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-12-03",
   "areas": {
     "akut": "Akut omhändertagande",
     "luft": "Andning & luftväg",
@@ -456,10 +456,10 @@
       "publisher": "Region Uppsala · Akademiska",
       "area": "tox",
       "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-24129",
-      "date": "2020-11-23",
+      "date": "2026-11-18",
       "scope": "Akademiska Barnsjukhuset",
       "format": "PDF hos utgivaren",
-      "checked": "2026-10-01",
+      "checked": "2026-12-03",
       "keywords": [
         "förgiftning",
         "intoxikation",
@@ -514,10 +514,10 @@
       "publisher": "Region Uppsala · Akademiska",
       "area": "trauma",
       "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-8766",
-      "date": "2025-11-28",
+      "date": "2026-11-23",
       "scope": "Barnkirurgi",
       "format": "PDF hos utgivaren",
-      "checked": "2026-10-01",
+      "checked": "2026-12-03",
       "keywords": [
         "skada"
       ],

@@ -409,3 +409,26 @@ Saknas fortfarande: en svensk patientlapp för "bröstsmärta – hjärtinfarkt 
 - Större omstrukturering (index.html-skriptet till egen fil, delad kod mellan apparna) är inte gjord.
 
 **Release-ordning nu:** ändra data/kod → `node tools/shard-hashes.mjs` → `node tools/csp.mjs` → `node tools/build-seo.mjs` → `npm test`.
+
+## Veckokontroll 3 december 2026 (ak-v10s66-dec)
+
+`node tools/check-links.mjs`: 435 dokument (286 Vuxna, 105 Barn, 44 Med hem), varav 154 i DocPlus.
+
+**Reviderade i DocPlus – ny text ur dagens PDF (`tools/pm-text.py`):**
+
+| ID | PM | Förut | Nu |
+|---|---|---|---|
+| 7809 | Eklampsi – behandling och profylax | 2020-06-18 | 2026-11-27 |
+| 30285 | Rekommenderade läkemedel vuxna | 2026-11-06 | 2026-11-19 |
+| 16963 | Trauma – mjältskador | 2023-05-26 | 2026-11-25 |
+| 57925 | Geriatrisk riskprofil | 2025-11-28 | 2026-12-01 |
+
+Innehåll värt att känna till: geriatrisk riskprofil gäller nu från 70 år (förut 75). Mjältskador: chockdefinitionen bygger på shock index > 1 (BT < 90 borttaget), helblod som alternativ i masstransfusion, eget avsnitt för övervakning av barn, profylaktisk embolisering har begränsat värde hos stabila barn. Eklampsi: samma doser, omskrivet med syfte och tydligare steg.
+
+**Barn – nya datum på korten:** Intoxikation barn – AVP Barnmedicin (2026-11-18), Lever- och mjältskador hos barn (2026-11-23).
+
+**Nya länkar (de gamla gav 404):** GL47 LÖF Nationella traumalarmskriterier, uppdatering 2026. GL294 SFFA Anafylaxi i fickformat 2026-11-12 (SFFA spärrar automatiska kontroller med 403; filen finns enligt sffa.se).
+
+**Kunde inte kontrolleras härifrån:** RCEM-PDF:erna och 1177 (429) svarade inte från Mac-skalet men gav 200 vid manuell kontroll samma dag. Förlagssidor som svarar 403 (ESC, ACEP, Wiley m.fl.) är oförändrade sedan förra kontrollen.
+
+`pmChecked` är 2026-12-03. 68 tester gröna.
