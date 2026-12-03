@@ -432,3 +432,7 @@ Innehåll värt att känna till: geriatrisk riskprofil gäller nu från 70 år (
 **Kunde inte kontrolleras härifrån:** RCEM-PDF:erna och 1177 (429) svarade inte från Mac-skalet men gav 200 vid manuell kontroll samma dag. Förlagssidor som svarar 403 (ESC, ACEP, Wiley m.fl.) är oförändrade sedan förra kontrollen.
 
 `pmChecked` är 2026-12-03. 68 tester gröna.
+
+## Opublicerade vasopressor-PM borttagna 3 december 2026 (ak-v10s67-utan-pressor-pm)
+
+`akm-adrenalin` (Adrenalin 0,01 mg/ml vid chock - AKM AS) och `akm-noradrenalin` (Noradrenalin i perifer infart 0,02 mg/ml - AKM AS) är borttagna. De var inte publicerade i DocPlus. Borttaget: posterna i `ak_index.json`, texten i `ak_LM.json`, PDF:erna i `documents/akm/`, sidorna under `pm/`, raderna i `tracking/documents.json` och sökproven i `tests/search-queries.json`. SWESEM Vasoaktiva infusioner via sprutpump (GL310) och DocPlus-PM 10049 finns kvar för noradrenalin. 284 dokument i Vuxna. 68 tester gröna.

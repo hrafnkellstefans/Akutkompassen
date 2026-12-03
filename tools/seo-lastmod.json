@@ -1,6 +1,6 @@
 {
   "https://akutkompassen.se/": {
-    "sha": "f095bd5c66b67944",
+    "sha": "af4864ff7debbbe4",
     "date": "2026-12-03"
   },
   "https://akutkompassen.se/barn/": {
@@ -16,7 +16,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/": {
-    "sha": "b17bc99ed56b064b",
+    "sha": "5520af48d4d41e8e",
     "date": "2026-12-03"
   },
   "https://akutkompassen.se/pm/89/": {
@@ -244,8 +244,8 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/11203/": {
-    "sha": "321f58873dcb0981",
-    "date": "2026-11-29"
+    "sha": "92ca6f3d25a85609",
+    "date": "2026-12-03"
   },
   "https://akutkompassen.se/pm/11265/": {
     "sha": "39e2ef7625e98ea7",
@@ -432,7 +432,7 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/30285/": {
-    "sha": "b4bcf8f169ae4747",
+    "sha": "835979824db763d3",
     "date": "2026-12-03"
   },
   "https://akutkompassen.se/pm/30667/": {
@@ -444,8 +444,8 @@
     "date": "2026-11-29"
   },
   "https://akutkompassen.se/pm/33518/": {
-    "sha": "ccc779188e9f9a1b",
-    "date": "2026-11-29"
+    "sha": "6b11954861a50bbe",
+    "date": "2026-12-03"
   },
   "https://akutkompassen.se/pm/33594/": {
     "sha": "f4a2c7be6fb1a7b4",
@@ -513,14 +513,6 @@
   },
   "https://akutkompassen.se/pm/61262/": {
     "sha": "f24f829b011aee5f",
-    "date": "2026-11-29"
-  },
-  "https://akutkompassen.se/pm/akm-adrenalin/": {
-    "sha": "5a5f7754daa62d4f",
-    "date": "2026-11-29"
-  },
-  "https://akutkompassen.se/pm/akm-noradrenalin/": {
-    "sha": "7a51aaa4bad8e36f",
     "date": "2026-11-29"
   }
 }

@@ -69,13 +69,13 @@ function battery(rows, idsOf) {
 }
 const count = (rows, ok) => rows.filter(ok).length;
 
-test('Vuxna: the 142 test searches find the expected document near the top', () => {
+test('Vuxna: the 141 test searches find the expected document near the top', () => {
   const rows = battery(Q.adult, adultIds);
-  assert.equal(rows.length, 142);
+  assert.equal(rows.length, 141);
   assert.deepEqual(rows.filter(r => !r.rank).map(r => r.q), [], 'searches that found none of the expected documents');
   const first = count(rows, r => r.rank === 1), top3 = count(rows, r => r.rank && r.rank <= 3);
-  assert.ok(first >= 126, `expected document first in ${first}/142 searches (5 okt 2026: 131)`);
-  assert.ok(top3 >= 133, `expected document in the top three in ${top3}/142 searches (5 okt 2026: 136)`);
+  assert.ok(first >= 126, `expected document first in ${first}/141 searches (5 okt 2026: 131)`);
+  assert.ok(top3 >= 133, `expected document in the top three in ${top3}/141 searches (5 okt 2026: 136)`);
   assert.deepEqual(rows.filter(r => r.cat === 'core' && r.rank > 8).map(r => `${r.q} (${r.rank})`), [],
     'common clinical searches must show the expected document on the first screen (top eight; 5 okt 2026: worst 6)');
 });
