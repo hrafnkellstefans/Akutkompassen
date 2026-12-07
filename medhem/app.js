@@ -55,7 +55,7 @@ function reset(){const was=location.hash;area='all';group='all';$('q').value='';
 // A new search, area or group gets its own history entry, so Back returns to the previous view.
 function writeUrl(push){const p=new URLSearchParams();const q=$('q').value.trim();if(q)p.set('q',q);if(area!=='all')p.set('omrade',area);if(group!=='all')p.set('grupp',group);const s=p.toString();const url=location.pathname+(s?'#'+s:'');if(url===location.pathname+location.hash)return;try{push?history.pushState({mh:1},'',url):history.replaceState(history.state,'',url);}catch{}}
 function applyUrl(){const p=new URLSearchParams(location.hash.slice(1));$('q').value=p.get('q')||'';area=data.areas[p.get('omrade')]?p.get('omrade'):'all';group=['vuxen','barn'].includes(p.get('grupp'))?p.get('grupp'):'all';render();}
-if(typeof document!=='undefined')(async()=>{try{const r=await fetch('./data.json?v=ak-v10s67-utan-pressor-pm');if(!r.ok)throw new Error('data');data=await r.json();
+if(typeof document!=='undefined')(async()=>{try{const r=await fetch('./data.json?v=ak-v10s68-docplus-akm');if(!r.ok)throw new Error('data');data=await r.json();
  let timer;$('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{const start=!new URLSearchParams(location.hash.slice(1)).get('q')&&$('q').value.trim();render();writeUrl(!!start);},120);};
  $('reset').onclick=reset;document.querySelectorAll('button[data-group]').forEach(b=>b.onclick=()=>{group=b.dataset.group;render();writeUrl(true);});
  document.querySelectorAll('[data-query]').forEach(b=>b.onclick=()=>{$('q').value=b.dataset.query;area='all';render();writeUrl(true);window.scrollTo(0,0);});

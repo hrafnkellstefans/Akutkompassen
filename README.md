@@ -436,3 +436,58 @@ Innehåll värt att känna till: geriatrisk riskprofil gäller nu från 70 år (
 ## Opublicerade vasopressor-PM borttagna 3 december 2026 (ak-v10s67-utan-pressor-pm)
 
 `akm-adrenalin` (Adrenalin 0,01 mg/ml vid chock - AKM AS) och `akm-noradrenalin` (Noradrenalin i perifer infart 0,02 mg/ml - AKM AS) är borttagna. De var inte publicerade i DocPlus. Borttaget: posterna i `ak_index.json`, texten i `ak_LM.json`, PDF:erna i `documents/akm/`, sidorna under `pm/`, raderna i `tracking/documents.json` och sökproven i `tests/search-queries.json`. SWESEM Vasoaktiva infusioner via sprutpump (GL310) och DocPlus-PM 10049 finns kvar för noradrenalin. 284 dokument i Vuxna. 68 tester gröna.
+
+
+## 41 AKM-PM från DocPlus 7 december 2026 (ak-v10s68-docplus-akm)
+
+En sökning i publika DocPlus på "AKM", "AKM AS" och "akutmottagningen" hittade dokument för Akademiskas akutmottagning som inte fanns på Akutkompassen. 41 har lagts till med text ur dagens PDF (`tools/pm-text.py`). 26 är kliniska och 15 organisatoriska dokument som läkare har nytta av.
+
+| ID | Titel | Område | Godkänt |
+|---|---|---|---|
+| 17267 | Förberedelser akuta operationer via akutmottagningen, VO Kirurgi och urologi | Gastro & buk | 2026-11-05 |
+| 6553 | Magtarmblödning omhändertagande akutmottagningen AKM AS | Gastro & buk | 2025-06-11 |
+| 6626 | Gravid kvinna på akutmottagningen AKM AS | Gyn/obst på AKM | 2023-11-30 |
+| 568 | Sexuellt övergrepp - omhändertagande av man över 18 år, akutmottagningen Akademiska sjukhuset | Gyn/obst på AKM | 2026-02-10 |
+| 7840 | Urakut sectio larmat från AIMA och akutmottagningen AKM AS | Gyn/obst på AKM | 2022-08-23 |
+| 6611 | Defibrillator - barn akutmottagningen AKM AS | HLR & hjärtstopp | 2022-11-28 |
+| 26237 | Stelkrampsvaccinering, delegering AKM AS | Infektion | 2022-01-04 |
+| 6568 | Hjärtövervakning på AKM AS | Kardiologi | 2021-02-09 |
+| 6557 | Smärtstillande vid tandvärk på akutmottagningen AKM AS | ÖNH & öga | 2019-06-02 |
+| 6529 | Ögonpatient handläggning akutmottagningen AKM AS | ÖNH & öga | 2021-05-07 |
+| 6208 | Akut sjuk person i personbil, omhändertagande i receptionen AKM AS | AKM-drift | 2026-02-02 |
+| 28165 | CBRNE-händelse vid Akutmottagningen AS | AKM-drift | 2023-02-17* |
+| 19384 | Digitaliserad akutjournal, startanteckning och tyst rapport AKM AS | AKM-drift | 2020-01-22 |
+| 15244 | Dokumentationsriktlinje, Akutmottagningen AKM AS | AKM-drift | 2026-10-20 |
+| 5807 | Dödsfall utanför akutmottagningen AKM AS | AKM-drift | 2021-12-02 |
+| 27322 | Fotografering och dokumentering av skador på patient i samband med besök på Akutmottagningen AS | AKM-drift | 2023-05-30 |
+| 3753 | Hemtransport från akutmottagningen AKM AS | AKM-drift | 2020-06-16 |
+| 32567 | Hänvisning av kirurgiska patienter från akutmottagningen till närakuten, Akutmottagningen AKM AS | AKM-drift | 2025-05-31 |
+| 28487 | Inskrivningsanteckningar på akutmottagningen | AKM-drift | 2025-02-12 |
+| 16162 | Korrekt hantering vid inkommande telefonsamtal från polisen AKM AS | AKM-drift | 2025-01-02 |
+| 46702 | Medicinskt ansvar -Patienter med tumörsjukdom på akutmottagningen | AKM-drift | 2025-08-07 |
+| 19017 | Primärjoursfördelning medicin AKM AS | AKM-drift | 2019-05-22 |
+| 45777 | Provtagning åt polisen vid Akutmottagningen AS | AKM-drift | 2025-02-03 |
+| 6521 | Remisshantering (intern) på akutmottagningen | AKM-drift | 2023-11-01 |
+| 6561 | Sårskador - receptionen akutmottagningen AKM AS | AKM-drift | 2023-11-01 |
+| 29233 | Teambaserat arbete på akutmottagningen, AS | AKM-drift | 2025-05-19 |
+| 62030 | Tidig läkarbedömning, TLB, AKM AS | AKM-drift | 2026-06-22 |
+| 18561 | Triage akutmottagningen AKM AS | AKM-drift | 2023-01-23 |
+| 62137 | Åtgärdsplan för chefsläkare vid kritisk belastning på akutmottagningen | AKM-drift | 2026-06-29 |
+| 26948 | Höftspår på akutmottagningen AKM AS | Ortopedi & hand | 2021-09-15 |
+| 7367 | Misstänkt ledprotesinfektion-rutin på akutmottagningen | Ortopedi & hand | 2025-12-17 |
+| 24391 | Patienter med handskada - rutin på akutmottagningen | Ortopedi & hand | 2025-04-07 |
+| 25150 | Artärgasprovtagning, arteria radialis och delegering AKM AS | Procedurer | 2026-02-02 |
+| 26947 | Ledpunktion på akutmottagningen AKM AS | Procedurer | 2021-09-06 |
+| 6593 | Time-Out på AKM AS | Procedurer | 2021-09-03 |
+| 30284 | Patient med självskadebeteende, suicidalrisk, AKM | Psykiatri & beroende | 2023-06-22 |
+| 3863 | Behandling vid MDPV-intox akutmottagningen AKM AS | Toxikologi | 2025-11-17 |
+| 17203 | Aspenkrage AKM AS | Trauma | 2022-04-25 |
+| 6681 | Huvudskada omhändertagande akutmottagningen AKM AS | Trauma | 2025-01-23 |
+| 6692 | Traumapatient som inkommer via receptionen AKM AS | Trauma | 2023-08-23 |
+| 20655 | Nefropyelostomikateter premedicinering Akutmottagningen AKM AS | Njure, urologi & elektrolyter | 2020-12-16 |
+
+\* CBRNE-händelse (28165) saknar godkännandedatum i PDF:en. Datumet är senaste revision enligt dokumenthistoriken, och står överst i texten så att kontrollen kan jämföra.
+
+**Inte tillagda** (rena arbetsbeskrivningar, delegeringar och interna rutiner för andra yrkesgrupper): arbetsbeskrivningar för sjuksköterska, undersköterska, omvårdnadsassistent, reception, farmaceut och behandlingssjuksköterska, sterilgods, Cosmic-registrering, läkemedelshantering, delegering av PVK, ID-märkning, enhetsöversikt, strålskydd, sekreterarbemanning, arbetsmiljöuppgifter, VFU-handledning, utbildningsansvariga, BHK, gipsteknik, tid till läkare, tillgänglighetsåtgärder och telefonuppföljning.
+
+**Även:** Traumamanual Region Uppsala (8474) har ny text från versionen godkänd 2026-12-03. Meningit och encefalit (id 20808) pekar sedan tidigare på det nya DocPlus-numret STYR-14040, så det saknas inte. `tracking/documents.json` har de nya ID:na (räknas först när workern driftsätts på nytt). `pmChecked` är 2026-12-07. 325 dokument i Vuxna, 68 tester gröna.

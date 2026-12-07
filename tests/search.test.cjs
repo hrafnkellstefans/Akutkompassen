@@ -59,7 +59,7 @@ for (const withBodies of [false, true]) {
 }
 
 test('Registry, source types and release versions are consistent', () => {
-  assert.equal(data.docs.length, 284);  // 3 dec 2026: −2 unpublished AKM vasopressor PM (akm-adrenalin, akm-noradrenalin). 17 nov 2026 house cleaning: +23 guidelines (GL293–GL315), −3 old ones (GL38, GL39, GL78), −1 withdrawn PM (6564).
+  assert.equal(data.docs.length, 325);  // 7 dec 2026: +41 AKM-PM från kompletterande DocPlus-sökning. 3 dec 2026: −2 unpublished AKM vasopressor PM (akm-adrenalin, akm-noradrenalin). 17 nov 2026 house cleaning: +23 guidelines (GL293–GL315), −3 old ones (GL38, GL39, GL78), −1 withdrawn PM (6564).
   assert.equal(new Set(data.docs.map(d => d.id)).size, data.docs.length);
   const newDocs = data.docs.filter(d => /^GL8[2-7]$/.test(d.id));
   assert.equal(newDocs.length, 6);
