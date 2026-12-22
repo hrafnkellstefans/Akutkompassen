@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-22",
   "areas": {
     "akut": "Akut omhändertagande",
     "luft": "Andning & luftväg",
@@ -16,26 +16,6 @@
     "trygg": "Barnets trygghet"
   },
   "docs": [
-    {
-      "id": "up-8416",
-      "title": "Osteomyelit och septisk artrit barn - handläggningsrutiner",
-      "source": "uppsala",
-      "publisher": "Region Uppsala · Akademiska",
-      "area": "inf",
-      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-8416",
-      "date": "2021-02-11",
-      "scope": "Akut barnsjukvård; Barnkirurgi",
-      "format": "PDF hos utgivaren",
-      "checked": "2026-10-01",
-      "keywords": [
-        "osteomyelit",
-        "septisk artrit",
-        "hälta",
-        "skelettinfektion",
-        "feber"
-      ],
-      "library": true
-    },
     {
       "id": "up-14495",
       "title": "Handläggning av särskilda patientgrupper på barnakuten",
@@ -250,10 +230,10 @@
       "publisher": "Region Uppsala · Akademiska",
       "area": "trygg",
       "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-57163",
-      "date": "2026-05-29",
+      "date": "2026-12-22",
       "scope": "Akademiska Barnsjukhuset",
       "format": "PDF hos utgivaren",
-      "checked": "2026-10-01",
+      "checked": "2026-12-22",
       "keywords": [
         "barn som far illa",
         "orosanmälan"
@@ -546,10 +526,10 @@
       "publisher": "Region Uppsala · Akademiska",
       "area": "akut",
       "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-21087",
-      "date": "2021-05-31",
+      "date": "2026-12-22",
       "scope": "Akutmottagningen",
       "format": "PDF hos utgivaren",
-      "checked": "2026-10-01",
+      "checked": "2026-12-22",
       "keywords": [
         "akutlarm",
         "larmkriterier",
@@ -1834,14 +1814,14 @@
     },
     {
       "id": "GL50",
-      "title": "ISPAD Paediatric DKA & HHS 2022",
+      "title": "ISPAD Paediatric DKA & HHS 2026",
       "source": "nationellt",
       "publisher": "ISPAD",
       "area": "met",
-      "url": "https://www.ispad.org/static/6dd62eae-c8cb-4b4a-84e1efc768505746/Ch11PediatricDiabetes.pdf",
-      "date": "",
-      "scope": "Internationell riktlinje för barn · dokumentår 2022.",
-      "format": "PDF hos utgivaren",
+      "url": "https://doi.org/10.1159/hrp/adaag078",
+      "date": "2026-12-03",
+      "scope": "Internationell riktlinje för barn · ersätter 2022 års version.",
+      "format": "Utgivarens sida",
       "keywords": [
         "DKA",
         "HHS",
@@ -1849,8 +1829,8 @@
         "diabetes",
         "barn"
       ],
-      "year": "2022",
-      "checked": "2026-10-01",
+      "year": "2026",
+      "checked": "2026-12-22",
       "advanced": true
     },
     {
@@ -1989,6 +1969,357 @@
         "dyspné",
         "drän"
       ]
+    },
+    {
+      "id": "up-53682",
+      "title": "Stroke hos barn – lokala riktlinjer, Akademiska Barnsjukhuset",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "neuro",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-53682",
+      "date": "2026-12-04",
+      "scope": "Komplement till nationella PM:et",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "stroke",
+        "trombolys",
+        "trombektomi",
+        "hemipares",
+        "barnstroke"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-21031",
+      "title": "Status epileptikus efter neonatalperioden – BIVA",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "neuro",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-21031",
+      "date": "2026-12-11",
+      "scope": "Akutmottagning, avdelning och BIVA",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "status epileptikus",
+        "kramper",
+        "krampanfall",
+        "midazolam",
+        "levetiracetam"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-9085",
+      "title": "Shuntdysfunktion, VP-shunt barn",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "neuro",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-9085",
+      "date": "2025-10-13",
+      "scope": "Barnneurologi",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "shunt",
+        "VP-shunt",
+        "hydrocefalus",
+        "huvudvärk",
+        "kräkningar"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-9417",
+      "title": "Lumbalpunktion vid misstänkt meningit och meningoencefalit",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "inf",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-9417",
+      "date": "2024-03-08",
+      "scope": "Akut barnsjukvård",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "lumbalpunktion",
+        "LP",
+        "meningit",
+        "encefalit",
+        "likvor"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-9342",
+      "title": "Fästingburna infektioner hos barn",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "inf",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-9342",
+      "date": "2026-10-26",
+      "scope": "Akut barnsjukvård",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "fästing",
+        "borrelia",
+        "TBE",
+        "tularemi",
+        "neuroborrelios"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-41449",
+      "title": "Pleuraempyem barn – akut handläggning och dränage",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "inf",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-41449",
+      "date": "2025-12-09",
+      "scope": "Akut barnsjukvård",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "empyem",
+        "pleuraempyem",
+        "pneumoni",
+        "pleuradränage"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-9341",
+      "title": "Elektrisk stöt på barn",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "akut",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-9341",
+      "date": "2026-06-25",
+      "scope": "Akut barnsjukvård",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "elolycka",
+        "elskada",
+        "strömstöt",
+        "EKG"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-474",
+      "title": "Akut smärta – barn äldre än 3 månader",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "smarta",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-474",
+      "date": "2019-12-20",
+      "scope": "Akademiska sjukhuset",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "smärta",
+        "smärtlindring",
+        "paracetamol",
+        "morfin",
+        "klonidin"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-473",
+      "title": "Akut smärta – barn yngre än 3 månader",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "smarta",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-473",
+      "date": "2025-10-08",
+      "scope": "Akademiska sjukhuset",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "smärta",
+        "smärtlindring",
+        "spädbarn",
+        "nyfödd",
+        "sockerlösning"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-87",
+      "title": "Ketoner utan acidos vid diabetes typ 1",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "met",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-87",
+      "date": "2026-07-28",
+      "scope": "Akut barnsjukvård",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "ketoner",
+        "ketos",
+        "diabetes",
+        "insulin"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-23265",
+      "title": "Hyperglykemi vid insulinpumpbehandling",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "met",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-23265",
+      "date": "2024-05-17",
+      "scope": "Barnakuten",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "insulinpump",
+        "hyperglykemi",
+        "insulinbrist",
+        "diabetes"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-9058",
+      "title": "Pylorusstenos",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "buk",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-9058",
+      "date": "2025-03-13",
+      "scope": "Barnkirurgi",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "pylorusstenos",
+        "kräkningar",
+        "spädbarn",
+        "alkalos"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-9066",
+      "title": "Sexuella övergrepp – prepubertala barn, inom 3 dagar",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "trygg",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-9066",
+      "date": "2024-06-13",
+      "scope": "Akademiska Barnsjukhuset",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "sexuellt övergrepp",
+        "spårsäkring",
+        "polisanmälan"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-1698",
+      "title": "Sexuellt övergrepp – puberterade ungdomar under 18 år, inom 7 dagar",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "trygg",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-1698",
+      "date": "2024-04-08",
+      "scope": "Region Uppsala",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "sexuellt övergrepp",
+        "våldtäkt",
+        "ungdom",
+        "spårsäkring"
+      ],
+      "library": true
+    },
+    {
+      "id": "up-32358",
+      "title": "Anorexia nervosa hos barn och ungdom – handläggning på barnsjukhuset",
+      "source": "uppsala",
+      "publisher": "Region Uppsala · Akademiska",
+      "area": "trygg",
+      "url": "https://publikdocplus.regionuppsala.se/Home/GetDocument?containerName=e0c73411-be4b-4fee-ac09-640f9e2c5d83&reference=DocPlusSTYR-32358",
+      "date": "2026-11-10",
+      "scope": "Akut barnsjukvård",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "anorexi",
+        "ätstörning",
+        "svält",
+        "refeeding",
+        "bradykardi"
+      ],
+      "library": true
+    },
+    {
+      "id": "snpf-stroke",
+      "title": "Stroke hos barn efter nyföddhetsperioden – nationella riktlinjer",
+      "source": "nationellt",
+      "publisher": "Svensk Neuropediatrisk Förening",
+      "area": "neuro",
+      "url": "https://snpf.barnlakarforeningen.se/wp-content/uploads/sites/4/2026/11/2026-11-03-PM-Stroke-hos-Barn.pdf",
+      "date": "2026-11-03",
+      "scope": "Nationell riktlinje",
+      "format": "PDF hos utgivaren",
+      "checked": "2026-12-22",
+      "keywords": [
+        "stroke",
+        "hemipares",
+        "trombolys",
+        "trombektomi",
+        "sinustrombos"
+      ]
+    },
+    {
+      "id": "GL341",
+      "title": "AAP Urinary Tract Infection, 8 Days to 5 Years 2026",
+      "source": "nationellt",
+      "publisher": "AAP",
+      "area": "buk",
+      "url": "https://doi.org/10.1542/peds.2026-078565",
+      "date": "2026-09-28",
+      "scope": "Internationell riktlinje för barn.",
+      "format": "Utgivarens sida",
+      "checked": "2026-12-22",
+      "keywords": [
+        "urinvägsinfektion",
+        "UVI",
+        "pyelonefrit",
+        "feber"
+      ],
+      "year": "2026",
+      "advanced": true
+    },
+    {
+      "id": "GL342",
+      "title": "UK Joint Societies Encephalitis in Children 2026",
+      "source": "nationellt",
+      "publisher": "UK Joint Specialist Societies",
+      "area": "inf",
+      "url": "https://doi.org/10.1016/j.jinf.2026.106890",
+      "date": "",
+      "scope": "Internationell riktlinje för barn · november 2026.",
+      "format": "Utgivarens sida",
+      "checked": "2026-12-22",
+      "keywords": [
+        "encefalit",
+        "autoimmun encefalit",
+        "aciklovir",
+        "kramper"
+      ],
+      "year": "2026",
+      "advanced": true
     }
   ]
 }

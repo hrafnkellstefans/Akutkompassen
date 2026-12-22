@@ -1,0 +1,34 @@
+# Veckokontroll: jämför PM-datum med DocPlus och kontrollerar att alla länkar fungerar.
+# Ändrar ingenting på webbplatsen. Vid avvikelser skapas (eller uppdateras) ett ärende med etiketten pm-kontroll.
+name: Veckokontroll av PM och länkar
+on:
+  schedule:
+    - cron: '17 5 * * 1' # måndagar 06:17 svensk vintertid
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  kontroll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: node tools/check-links.mjs --report rapport.md > /dev/null
+      - name: Skapa eller uppdatera ärende
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if grep -q '^<!-- findings: 0 -->' rapport.md; then echo 'Inga avvikelser.'; exit 0; fi
+          gh label create pm-kontroll --color B6532F --description 'Veckokontroll av PM och länkar' 2>/dev/null || true
+          nr=$(gh issue list --label pm-kontroll --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$nr" ]; then
+            gh issue comment "$nr" --body-file rapport.md
+          else
+            gh issue create --title "PM- och länkkontroll $(date +%F)" --label pm-kontroll --body-file rapport.md
+          fi

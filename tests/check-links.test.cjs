@@ -46,3 +46,16 @@ test('Report: findings first, robots-blocked links folded away, nothing to do sa
   assert.doesNotMatch(md, /Inga avvikelser/);
   assert.match(report({date: '2026-10-05', pdf: false, results: []}), /pdftotext saknas/);
 });
+
+test('A PDF link that now opens a web page is reported, although the server answers 200', async () => {
+  const {classify, report} = await load();
+  const url = 'https://example.org/riktlinje.pdf';
+  assert.equal(classify({status: 200, type: 'text/html; charset=utf-8', finalUrl: 'https://example.org/start'}, url), 'landing');
+  assert.equal(classify({status: 200, type: 'text/html', finalUrl: url}, url), 'ok');
+  assert.equal(classify({status: 200, type: 'application/pdf'}, url), 'ok');
+  assert.equal(classify({status: 200, type: 'text/html'}, 'https://example.org/riktlinje'), 'ok');
+  assert.equal(classify({status: 404, type: 'text/html'}, url), 'gone');
+  const md = report({date: '2026-12-22', pdf: true, results: [{lib: 'Vuxna', id: 'x', title: 'Riktlinje', url, kind: 'landing', finalUrl: 'https://example.org/start', docplus: false}]});
+  assert.match(md, /^<!-- findings: 1 -->/);
+  assert.match(md, /## Öppnar en webbsida i stället för dokumentet \(1\)/);
+});

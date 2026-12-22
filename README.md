@@ -491,3 +491,139 @@ En sökning i publika DocPlus på "AKM", "AKM AS" och "akutmottagningen" hittade
 **Inte tillagda** (rena arbetsbeskrivningar, delegeringar och interna rutiner för andra yrkesgrupper): arbetsbeskrivningar för sjuksköterska, undersköterska, omvårdnadsassistent, reception, farmaceut och behandlingssjuksköterska, sterilgods, Cosmic-registrering, läkemedelshantering, delegering av PVK, ID-märkning, enhetsöversikt, strålskydd, sekreterarbemanning, arbetsmiljöuppgifter, VFU-handledning, utbildningsansvariga, BHK, gipsteknik, tid till läkare, tillgänglighetsåtgärder och telefonuppföljning.
 
 **Även:** Traumamanual Region Uppsala (8474) har ny text från versionen godkänd 2026-12-03. Meningit och encefalit (id 20808) pekar sedan tidigare på det nya DocPlus-numret STYR-14040, så det saknas inte. `tracking/documents.json` har de nya ID:na (räknas först när workern driftsätts på nytt). `pmChecked` är 2026-12-07. 325 dokument i Vuxna, 68 tester gröna.
+
+## Stor uppdatering 22 december 2026 (ak-v10s70-jul)
+
+Länk- och versionskontroll, genomgång av DocPlus (182 sökord, ca 2 500 dokument) och sökning efter nya riktlinjer. 403 dokument i Vuxna, 122 i Barn.
+
+**PM uppdaterade till aktuell version i DocPlus:**
+
+| ID | PM | Var | Nu |
+|---|---|---|---|
+| 9109 | Kompartmentsyndrom – akut | 2022-08-01 | 2026-12-16 |
+| 21087 | Akutlarm vuxen och barn AKM AS (även Barn) | 2021-05-31 | 2026-12-22 |
+| 7884 | Hjärtstopp gravid kvinna | 2019-06-27 | 2026-12-11 |
+| 29001 | Ledningsläkare akutmottagningen | 2025-04-24 | 2026-12-22 |
+| 45777 | Provtagning åt polisen | 2025-02-03 | 2026-12-21 |
+| up-57163 | Oväntade dödsfall hos barn och ungdomar (Barn, datum) | 2026-05-29 | 2026-12-22 |
+
+Kompartmentsyndrom: tryckmätning används igen vid svårtolkad klinik (den gamla texten sade att den inte används). Observationslistan i bilagan visas bara i originalet.
+
+**Borttagna, finns inte längre i DocPlus:** 4424 NIV Respironics, 6198 Alkoholpåverkade patienter AKM, 6532 Våld i nära relation AKM, 6611 Defibrillator – barn AKM, 6521 Remisshantering (intern), up-8416 Osteomyelit/septisk artrit barn. GL300 SGF nedre GI-blödning hittades inte på föreningens nya webbplats; ESGE 2021 (GL329) är tillagd i stället.
+
+**Rättade länkar:** GL299 och GL301 (SGF har flyttat till qrora.com), GL12 (RCEM juni 2026), GL57 (GOLD 2027), GL50 (ISPAD 2026), GL65, GL96 och GL97 (Giftinformationscentralens nya webbplats; antidotlistan är inte längre öppet publicerad, länken går till Antidotregistret), GL169 (ACEM).
+
+**Nya lokala PM (56 i Vuxna, 15 i Barn)** och **nya riktlinjer (GL316–GL340 i Vuxna; snpf-stroke, GL341 och GL342 i Barn)**. Tio PM med dos- eller graderingstabeller som inte går att återge säkert som text är bara titel, sökord och länk (`txt: 0`): 14356, 8634, 8683, 8361, 52379, 25415, 36817, 11922, 15494, 5843.
+
+**Alla nya dokument:**
+
+| ID | Titel | Område | Datum |
+|---|---|---|---|
+| 2739 | Akuta barntrauman – barn 15–18 år | Trauma | 2026-01-27 |
+| 65251 | Råd vid akut skadad patient, Brännskadecentrum | Trauma | 2026-09-02 |
+| 16960 | Infektionsprofylax efter skallbasfraktur | Trauma | 2024-04-13 |
+| 4060 | Elkonvertering, DC-konvertering | Kardiologi | 2024-06-12 |
+| 12825 | Perikardit, perimyokardit och myokardit – diagnostik och behandling av infektiös orsak | Kardiologi | 2026-11-19 |
+| 49571 | Aortadissektion typ B – handläggning | Kardiologi | 2025-06-07 |
+| 3499 | Amiodaron (Cordarone) – spädning vid hjärt-lungräddning | HLR & hjärtstopp | 2026-08-05 |
+| 14356 | Akutläkemedel – doseringsexempel vuxen och barn | Läkemedel | 2026-01-12 |
+| 40854 | Antikoagulantia, trombocythämning och neurokirurgi | Antikoagulation & VTE | 2026-11-26 |
+| 8656 | Waran och höftfraktur – reversering av PK inför akut operation | Antikoagulation & VTE | 2025-04-29 |
+| 13253 | Akut porta- och mesenterialventrombos | Antikoagulation & VTE | 2026-09-10 |
+| 24288 | Rädda hjärnan – Metalyse (tenekteplas) vid akut hjärninfarkt | Neurologi & stroke | 2024-04-08 |
+| 8634 | Rädda hjärnan – Actilyse (alteplas) vid akut hjärninfarkt | Neurologi & stroke | 2025-01-16 |
+| 8683 | Rädda hjärnan – NIHSS (kortversion) | Neurologi & stroke | 2024-12-03 |
+| 27826 | Dubbel trombocythämning vid högrisk-TIA eller lindrig ischemisk stroke | Neurologi & stroke | 2021-06-17 |
+| 45776 | Strokeutredning vid retinal artärocklusion och amaurosis fugax | Neurologi & stroke | 2025-04-24 |
+| 60274 | Parkinsons sjukdom – läkemedelsbehandling vid akut sjukdom eller operation | Neurologi & stroke | 2026-01-26 |
+| 30044 | Patienter med ryggmärgsstimulering som söker akut | Neurologi & stroke | 2022-08-29 |
+| 52379 | Penicillinallergi | Infektion | 2026-05-05 |
+| 8964 | Feber efter vistelse i tropikerna | Infektion | 2021-06-09 |
+| 19159 | Rabiesprofylax | Infektion | 2025-07-15 |
+| 9994 | Postexpositionsprofylax vid risk för hiv-smitta | Infektion | 2024-05-15 |
+| 42258 | Stickincident eller annan exponering för blodsmitta | Infektion | 2026-10-29 |
+| 31648 | Kortikosteroider vid samhällsförvärvad svår pneumoni | Infektion | 2025-11-13 |
+| 58028 | Patient med misstänkt infektion på akutrummet – rutin | Infektion | 2026-02-12 |
+| 34284 | Parapneumonisk pleuravätska och empyem hos vuxna | Infektion | 2024-12-17 |
+| 5843 | Högsmittsam allvarlig infektion (HSAI) | Infektion | 2026-06-23 |
+| 8037 | Leversvikt – kunskapsunderlag | Gastro & buk | 2026-01-14 |
+| 3308 | Esofagusvaricer | Gastro & buk | 2026-06-16 |
+| 3369 | Leverencefalopati | Gastro & buk | 2026-10-29 |
+| 33336 | Akut laparotomi – vårdprogram, VO Kirurgi och urologi | Gastro & buk | 2026-03-25 |
+| 26332 | Dialysfistel – hantering vid stopp | Njure, urologi & elektrolyter | 2026-03-02 |
+| 4003 | Dialyspatient – omhändertagande på vårdavdelning | Njure, urologi & elektrolyter | 2025-01-30 |
+| 17311 | Thorax- och pleuradränage – regionalt tillägg | Lunga & luftväg | 2026-09-24 |
+| 951 | Vårdintyg – ansvar och roller | Psykiatri & beroende | 2026-07-23 |
+| 65980 | LVM – läkares anmälningsskyldighet | Psykiatri & beroende | 2026-12-01 |
+| 11774 | Anorexia nervosa – patienter i behov av somatisk vård | Psykiatri & beroende | 2021-11-29 |
+| 32589 | Fotledsfraktur – handläggning | Ortopedi & hand | 2024-02-19 |
+| 61458 | Öppna tibiafrakturer – riktlinjer för handläggning | Ortopedi & hand | 2026-05-25 |
+| 9582 | Digitalnervskada – akuta nervskador, Handkirurgi | Ortopedi & hand | 2025-01-29 |
+| 9590 | Bennettfraktur – Handkirurgi | Ortopedi & hand | 2025-01-06 |
+| 32019 | Spiral- och snedfraktur i metakarpalben | Ortopedi & hand | 2026-03-17 |
+| 28561 | Replantation och revaskularisering vid amputationsskada i övre extremitet | Ortopedi & hand | 2026-05-29 |
+| 31197 | Gravida och nyförlösta – sepsis och septisk chock | Gyn/obst på AKM | 2026-07-15 |
+| 31180 | Blödning i sen graviditet | Gyn/obst på AKM | 2026-07-15 |
+| 8361 | Blödning efter förlossning (postpartumblödning, PPH) | Gyn/obst på AKM | 2026-12-22 |
+| 30640 | Onormal blödning från livmodern före menopaus | Gyn/obst på AKM | 2026-12-22 |
+| 8423 | Missfall – behandling | Gyn/obst på AKM | 2026-11-27 |
+| 7888 | Hyperemesis gravidarum och graviditetsillamående | Gyn/obst på AKM | 2024-06-24 |
+| 4441 | Sexuellt övergrepp, våldtäkt – kvinna över 18 år | Gyn/obst på AKM | 2025-11-18 |
+| 15494 | Ovariellt hyperstimuleringssyndrom (OHSS) | Gyn/obst på AKM | 2025-09-29 |
+| 36817 | CRS och ICANS efter bispecifika antikroppar vid myelom | Hematologi & onkologi | 2024-08-15 |
+| 22121 | Erytrocyttransfusion | Hematologi & onkologi | 2026-04-24 |
+| 11922 | Akut och postoperativ smärta – vuxna inom slutenvård | Läkemedel | 2026-12-11 |
+| 25415 | Läkemedelsjustering vid vätskebrist | Läkemedel | 2025-09-22 |
+| 57527 | Vårdprogram för våld i nära relationer – Region Uppsala | AKM-drift | 2026-12-04 |
+| GL316 | Fifth Universal Definition of Myocardial Infarction 2026 (ESC/ACC/AHA/WHF) | Kardiologi | 2026-08-28 |
+| GL317 | ACC/AHA Acute Coronary Syndromes 2025 | Kardiologi | 2025 |
+| GL318 | ESC Peripheral Arterial and Aortic Diseases 2024 | Kardiologi | 2024-08-30 |
+| GL319 | ACEP Clinical Policy – Asymptomatic Elevated Blood Pressure 2025 | Kardiologi | 2025 |
+| GL320 | ACEP Clinical Policy – Suspected Acute Venous Thromboembolic Disease 2026 | Antikoagulation & VTE | 2026 |
+| GL321 | NCS/SCCM Antithrombotic-Associated Intracranial Hemorrhage 2026 | Antikoagulation & VTE | 2026-09-24 |
+| GL322 | ESO Blood Pressure in Acute Ischaemic Stroke and ICH – update 2025 | Neurologi & stroke | 2026 |
+| GL323 | AHS Migraine in the Emergency Department – parenteral treatment 2025 | Neurologi & stroke | 2026 |
+| GL324 | Delirium in Older ED Patients – GRADE guideline 2026 | Neurologi & stroke | 2026 |
+| GL325 | EAN/ESCMID Infectious Encephalitis in Adults 2026 | Infektion | 2026 |
+| GL326 | SGF Akut svår ulcerös kolit 2026 | Gastro & buk | 2026-09-01 |
+| GL327 | SGF Alkoholhepatit 2026 | Gastro & buk | 2026-11-25 |
+| GL328 | ACG Colonic Diverticulitis 2026 | Gastro & buk | 2026 |
+| GL329 | ESGE Lower Gastrointestinal Bleeding 2021 | Gastro & buk | 2021 |
+| GL330 | ADA/EASD Hyperglycemic Crises in Adults 2024 | Endokrin | 2024 |
+| GL331 | ETA Thyroid Storm – joint consensus 2026 | Endokrin | 2026-08-01 |
+| GL332 | IPNET Acute Porphyria 2026 | Endokrin | 2026 |
+| GL333 | ATS Noninvasive Respiratory Support in Acute Respiratory Failure 2026 | Lunga & luftväg | 2026-09-01 |
+| GL334 | GIC Åtgärder vid förgiftning | Toxikologi | 2026 |
+| GL335 | RCEM Safety Flash – Eating Disorder Red Flags 2026 | Psykiatri & beroende | 2026 |
+| GL336 | EUSEM Acute Pain Management in the ED and Prehospital Care 2026 | Procedurer | 2026 |
+| GL337 | RCEM Safety Flash – Management of Arterial Trauma 2026 | Trauma | 2026 |
+| GL338 | RCEM Haemophilia in the Emergency Department 2026 | Hematologi & onkologi | 2026 |
+| GL339 | ITP with Critical Bleeding – emergency guideline 2026 | Hematologi & onkologi | 2026 |
+| GL340 | RCEM Safety Flash – Weight Loss Drugs (GLP-1) 2026 | Läkemedel | 2026 |
+| up-53682 | Stroke hos barn – lokala riktlinjer, Akademiska Barnsjukhuset | Barn: Neurologi & kramper | 2026-12-04 |
+| up-21031 | Status epileptikus efter neonatalperioden – BIVA | Barn: Neurologi & kramper | 2026-12-11 |
+| up-9085 | Shuntdysfunktion, VP-shunt barn | Barn: Neurologi & kramper | 2025-10-13 |
+| up-9417 | Lumbalpunktion vid misstänkt meningit och meningoencefalit | Barn: Feber & infektion | 2024-03-08 |
+| up-9342 | Fästingburna infektioner hos barn | Barn: Feber & infektion | 2026-10-26 |
+| up-41449 | Pleuraempyem barn – akut handläggning och dränage | Barn: Feber & infektion | 2025-12-09 |
+| up-9341 | Elektrisk stöt på barn | Barn: Akut omhändertagande | 2026-06-25 |
+| up-474 | Akut smärta – barn äldre än 3 månader | Barn: Smärta & procedurer | 2019-12-20 |
+| up-473 | Akut smärta – barn yngre än 3 månader | Barn: Smärta & procedurer | 2025-10-08 |
+| up-87 | Ketoner utan acidos vid diabetes typ 1 | Barn: Diabetes & metabolism | 2026-07-28 |
+| up-23265 | Hyperglykemi vid insulinpumpbehandling | Barn: Diabetes & metabolism | 2024-05-17 |
+| up-9058 | Pylorusstenos | Barn: Buk & urologi | 2025-03-13 |
+| up-9066 | Sexuella övergrepp – prepubertala barn, inom 3 dagar | Barn: Barnets trygghet | 2024-06-13 |
+| up-1698 | Sexuellt övergrepp – puberterade ungdomar under 18 år, inom 7 dagar | Barn: Barnets trygghet | 2024-04-08 |
+| up-32358 | Anorexia nervosa hos barn och ungdom – handläggning på barnsjukhuset | Barn: Barnets trygghet | 2026-11-10 |
+| snpf-stroke | Stroke hos barn efter nyföddhetsperioden – nationella riktlinjer | Barn: Neurologi & kramper | 2026-11-03 |
+| GL341 | AAP Urinary Tract Infection, 8 Days to 5 Years 2026 | Barn: Buk & urologi | 2026-09-28 |
+| GL342 | UK Joint Societies Encephalitis in Children 2026 | Barn: Feber & infektion | 2026 |
+
+**Fel som rättats:**
+
+- `tools/check-links.mjs` godkände länkar till en PDF som numera leder till en vanlig webbsida med svar 200. Tre SGF-länkar var trasiga utan att det syntes. De redovisas nu under ”Öppnar en webbsida i stället för dokumentet”.
+- `.github/workflows/` har aldrig funnits i repot, så veckokontrollen och testerna vid push har inte körts. `pm-kontroll.yml` och `tester.yml` är tillagda. Kontrollera att de följer med vid commit (mappen är dold i Finder).
+- **Sökning:** nytt fält `narrow` i `ak_index.json` för PM som gäller ett specialfall (sepsis hos gravida, aortadissektion typ B m.fl.). De rankas under det allmänna PM:et tills sökningen nämner specialfallet.
+- `barn/app.js` och `medhem/app.js` hämtade `data.json` med förra versionens namn. `tests/offline.test.cjs` kontrollerar det nu.
+
+`tracking/documents.json` är uppdaterad; popularitetsräknaren räknar de nya dokumenten först när Cloudflare-workern har driftsatts på nytt.

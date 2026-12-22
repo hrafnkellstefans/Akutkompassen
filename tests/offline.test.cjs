@@ -82,6 +82,8 @@ test('The release name is the same in sw.js, both pages and the data index', () 
   assert.ok(read('index.html').includes(`data-v="${v}"`));
   assert.ok(read('barn/index.html').includes(`data-v="${v}"`));
   assert.ok(read('medhem/index.html').includes(`data-v="${v}"`));
+  // The two data registers must follow the release too, or a visitor can get last release's list from the HTTP cache.
+  for (const f of ['barn/app.js', 'medhem/app.js']) assert.ok(read(f).includes(`data.json?v=${v}`), `${f} fetches data.json with an old release name`);
 });
 
 test('Everything the pages load from this site is in the offline shell, and every shell file exists', () => {

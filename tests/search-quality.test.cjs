@@ -69,15 +69,23 @@ function battery(rows, idsOf) {
 }
 const count = (rows, ok) => rows.filter(ok).length;
 
-test('Vuxna: the 141 test searches find the expected document near the top', () => {
+test('Vuxna: the 150 test searches find the expected document near the top', () => {
   const rows = battery(Q.adult, adultIds);
-  assert.equal(rows.length, 141);
+  assert.equal(rows.length, 150);
   assert.deepEqual(rows.filter(r => !r.rank).map(r => r.q), [], 'searches that found none of the expected documents');
   const first = count(rows, r => r.rank === 1), top3 = count(rows, r => r.rank && r.rank <= 3);
-  assert.ok(first >= 126, `expected document first in ${first}/141 searches (5 okt 2026: 131)`);
-  assert.ok(top3 >= 133, `expected document in the top three in ${top3}/141 searches (5 okt 2026: 136)`);
+  assert.ok(first >= 126, `expected document first in ${first}/150 searches (5 okt 2026: 131)`);
+  assert.ok(top3 >= 133, `expected document in the top three in ${top3}/150 searches (5 okt 2026: 136)`);
   assert.deepEqual(rows.filter(r => r.cat === 'core' && r.rank > 8).map(r => `${r.q} (${r.rank})`), [],
     'common clinical searches must show the expected document on the first screen (top eight; 5 okt 2026: worst 6)');
+});
+
+test('Vuxna: a PM about a special case does not outrank the general one, but is first when named', () => {
+  assert.notEqual(adultIds('sepsis')[0], '31197');
+  assert.equal(adultIds('septisk chock')[0], '10049');
+  assert.equal(adultIds('aortadissektion')[0], '11265');
+  assert.equal(adultIds('sepsis gravid')[0], '31197');
+  assert.equal(adultIds('aortadissektion typ b')[0], '49571');
 });
 
 test('Barn: the 64 test searches find the expected document near the top', () => {

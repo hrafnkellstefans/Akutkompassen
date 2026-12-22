@@ -82,11 +82,16 @@ async function pool(items, fn) {
   return out;
 }
 const sameAddress = (a, b) => {try {const x = new URL(a), y = new URL(b); return x.host.replace(/^www\./, '') === y.host.replace(/^www\./, '') && x.pathname.replace(/\/$/, '') === y.pathname.replace(/\/$/, '');} catch {return a === b;}};
-function classify(r, url) {
+// A guideline stored as a PDF that now answers 200 with a web page: the publisher moved its site and sends
+// every old address to a start page (SGF 2026). The status says OK, but the document is gone.
+// The address must have changed: PubMed Central shows a short wait page on the PDF's own address.
+export const lostPdf = (r, url) => /\.pdf(?:$|[?#])/i.test(url) && /text\/html/i.test(r.type || '') && !sameAddress(r.finalUrl || url, url);
+export function classify(r, url) {
   if (r.status === 0) return 'unreachable';
   if (r.status === 404 || r.status === 410) return 'gone';
   if ([401, 403, 429].includes(r.status)) return 'blocked';
   if (r.status >= 400) return 'unreachable';
+  if (lostPdf(r, url)) return 'landing';
   if (r.moved) return 'moved';
   return 'ok';
 }
@@ -120,8 +125,8 @@ export function report({date, pdf, results}) {
   const of = k => results.filter(r => r.kind === k);
   const lines = [], table = (rows, head, row) => {if (!rows.length) return; lines.push('', '| ' + head.join(' | ') + ' |', '|' + head.map(() => '---').join('|') + '|', ...rows.map(r => '| ' + row(r).map(esc).join(' | ') + ' |'));};
   const link = r => `[${esc(r.title)}](${r.url})`;
-  const revised = of('revised'), older = of('older'), notpdf = of('notpdf'), gone = of('gone'), blocked = of('blocked'), unreachable = of('unreachable'), moved = of('moved');
-  const findings = revised.length + older.length + notpdf.length + gone.length + moved.length;
+  const revised = of('revised'), older = of('older'), notpdf = of('notpdf'), gone = of('gone'), blocked = of('blocked'), unreachable = of('unreachable'), moved = of('moved'), landing = of('landing');
+  const findings = revised.length + older.length + notpdf.length + gone.length + moved.length + landing.length;
   lines.push(`<!-- findings: ${findings} -->`, `# PM- och länkkontroll ${date}`, '',
     `Kontrollerade ${results.length} dokument: ${results.filter(r => r.lib === 'Vuxna').length} i Vuxna, ${results.filter(r => r.lib === 'Barn').length} i Barn och ${results.filter(r => r.lib === 'Med hem').length} i Med hem, varav ${results.filter(r => r.docplus).length} i DocPlus.` +
     ` Ingenting ändras automatiskt på webbplatsen.`);
@@ -133,6 +138,8 @@ export function report({date, pdf, results}) {
     table(older, ['Bibliotek', 'Dokument', 'Datum här', 'Datum i DocPlus'], r => [r.lib, link(r), r.known, r.live]);}
   if (gone.length || notpdf.length) {lines.push('', `## Borttagna eller trasiga länkar (${gone.length + notpdf.length})`, '', 'Sidan finns inte längre (404/410), eller DocPlus svarar utan PDF (dokumentet kan vara upphävt).');
     table([...gone, ...notpdf], ['Bibliotek', 'Dokument', 'Svar'], r => [r.lib, link(r), r.kind === 'notpdf' ? 'ingen PDF' : r.status]);}
+  if (landing.length) {lines.push('', `## Öppnar en webbsida i stället för dokumentet (${landing.length})`, '', 'Länken gick till en PDF men leder nu till en vanlig webbsida. Utgivaren har troligen bytt webbplats; leta upp dokumentet där.');
+    table(landing, ['Bibliotek', 'Dokument', 'Leder till'], r => [r.lib, link(r), r.finalUrl]);}
   if (moved.length) {lines.push('', `## Flyttade (${moved.length})`, '', 'Länken fungerar, men sidan har flyttat permanent (301/308). Byt gärna till den nya adressen.');
     table(moved, ['Bibliotek', 'Dokument', 'Ny adress'], r => [r.lib, link(r), r.moved]);}
   if (blocked.length || unreachable.length) {lines.push('', `<details><summary>Kunde inte kontrolleras automatiskt (${blocked.length + unreachable.length})</summary>`, '', 'Många förlag stoppar automatiska kontroller (401/403/429), och vissa svarade inte. Det betyder inte att länken är trasig; öppna den i webbläsaren vid behov.');
