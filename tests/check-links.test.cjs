@@ -59,3 +59,12 @@ test('A PDF link that now opens a web page is reported, although the server answ
   assert.match(md, /^<!-- findings: 1 -->/);
   assert.match(md, /## Öppnar en webbsida i stället för dokumentet \(1\)/);
 });
+
+test("Springer's cookie page in front of a PDF counts as not checkable, not as a lost document", async () => {
+  const {classify} = await load();
+  const url = 'https://link.springer.com/content/pdf/10.1007/s00134-026-08361-1.pdf';
+  const gate = to => ({status: 200, type: 'text/html', finalUrl: 'https://idp.springer.com/transit?redirect_uri=' + encodeURIComponent(to) + '&code=x'});
+  assert.equal(classify(gate(url), url), 'blocked');
+  assert.equal(classify(gate('https://link.springer.com/'), url), 'landing');
+  assert.equal(classify({...gate(url), status: 404}, url), 'gone');
+});

@@ -86,12 +86,15 @@ const sameAddress = (a, b) => {try {const x = new URL(a), y = new URL(b); return
 // every old address to a start page (SGF 2026). The status says OK, but the document is gone.
 // The address must have changed: PubMed Central shows a short wait page on the PDF's own address.
 export const lostPdf = (r, url) => /\.pdf(?:$|[?#])/i.test(url) && /text\/html/i.test(r.type || '') && !sameAddress(r.finalUrl || url, url);
+// Springer sends some servers (GitHub's among them) through a cookie page, idp.springer.com/transit?redirect_uri=<the PDF>,
+// and never on to the PDF. A page that promises to send us back to the same address is a gate, not a lost document.
+export const loginGate = (r, url) => {try {const back = new URL(r.finalUrl).searchParams.get('redirect_uri'); return !!back && sameAddress(back, url);} catch {return false;}};
 export function classify(r, url) {
   if (r.status === 0) return 'unreachable';
   if (r.status === 404 || r.status === 410) return 'gone';
   if ([401, 403, 429].includes(r.status)) return 'blocked';
   if (r.status >= 400) return 'unreachable';
-  if (lostPdf(r, url)) return 'landing';
+  if (lostPdf(r, url)) return loginGate(r, url) ? 'blocked' : 'landing';
   if (r.moved) return 'moved';
   return 'ok';
 }
@@ -142,7 +145,7 @@ export function report({date, pdf, results}) {
     table(landing, ['Bibliotek', 'Dokument', 'Leder till'], r => [r.lib, link(r), r.finalUrl]);}
   if (moved.length) {lines.push('', `## Flyttade (${moved.length})`, '', 'Länken fungerar, men sidan har flyttat permanent (301/308). Byt gärna till den nya adressen.');
     table(moved, ['Bibliotek', 'Dokument', 'Ny adress'], r => [r.lib, link(r), r.moved]);}
-  if (blocked.length || unreachable.length) {lines.push('', `<details><summary>Kunde inte kontrolleras automatiskt (${blocked.length + unreachable.length})</summary>`, '', 'Många förlag stoppar automatiska kontroller (401/403/429), och vissa svarade inte. Det betyder inte att länken är trasig; öppna den i webbläsaren vid behov.');
+  if (blocked.length || unreachable.length) {lines.push('', `<details><summary>Kunde inte kontrolleras automatiskt (${blocked.length + unreachable.length})</summary>`, '', 'Många förlag stoppar automatiska kontroller (401/403/429 eller en mellansida för inloggning), och vissa svarade inte. Det betyder inte att länken är trasig; öppna den i webbläsaren vid behov.');
     table([...blocked, ...unreachable], ['Bibliotek', 'Dokument', 'Svar'], r => [r.lib, link(r), r.status || r.error]); lines.push('', '</details>');}
   return lines.join('\n') + '\n';
 }

@@ -627,3 +627,12 @@ Kompartmentsyndrom: tryckmätning används igen vid svårtolkad klinik (den gaml
 - `barn/app.js` och `medhem/app.js` hämtade `data.json` med förra versionens namn. `tests/offline.test.cjs` kontrollerar det nu.
 
 `tracking/documents.json` är uppdaterad; popularitetsräknaren räknar de nya dokumenten först när Cloudflare-workern har driftsatts på nytt.
+
+## Uppföljning 22 december 2026 (ak-v10s71-jul)
+
+401 dokument i Vuxna, 122 i Barn.
+
+- **Borttagna:** 8037 Leversvikt – kunskapsunderlag (främst omvårdnad) och 4003 Dialyspatient – omhändertagande på vårdavdelning (slutenvård). Båda lades till i ak-v10s70-jul och finns kvar i DocPlus.
+- **Länk:** GL329 ESGE nedre GI-blödning 2021 går nu direkt till PDF:en hos ESGE. Den tidigare DOI-länken fungerar i webbläsare men gav 404 i GitHubs kontroll.
+- **Veckokontrollen:** Springers mellansida (idp.springer.com) räknas som "kunde inte kontrolleras automatiskt" i stället för som ett försvunnet dokument.
+- `tracking/documents.json` är uppdaterad.
