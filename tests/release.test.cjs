@@ -36,7 +36,7 @@ test('Links are only rendered through safeUrl, and javascript: never becomes a l
   assert.equal(safeUrl('https://www.1177.se/'), 'https://www.1177.se/');
 });
 
-test('Snabbguides are removed and the clinical-responsibility note is visible on every app page', () => {
+test('The old PDF snabbguides are gone and the clinical-responsibility note is visible on every app page', () => {
   assert.ok(!fs.existsSync(path.join(root, 'akutversioner')), 'akutversioner/ still exists');
   for (const p of ['index.html', 'sw.js', 'ak_index.json', 'tools/build-seo.mjs', 'sitemap.xml', 'pm/index.html'])
     assert.doesNotMatch(read(p), /summaryUrl|akutversioner|acute-version/, p);

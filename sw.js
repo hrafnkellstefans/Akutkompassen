@@ -3,8 +3,8 @@
 // and switches by itself at the next start. All files of one release come from one cache, so a page
 // never mixes old and new files.
 // Bump VERSION on every release (the same string as data-v in index.html, barn/index.html and medhem/index.html).
-const VERSION = 'ak-v10s71-jul';
-const SHELL = ['./', './index.html', './om/', './om/index.html', './pm/pm.css', './shared.css', './usability.js', './search-terms.js', './popularity.js', './visitor-analytics.js', './popularity-config.js', './statistik.html', './manifest.webmanifest', './logo-v2.png', './favicon.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './ak_index.json', './barn/', './barn/index.html', './barn/app.js', './barn/data.json', './barn/manifest.webmanifest', './medhem/', './medhem/index.html', './medhem/app.js', './medhem/medhem.css', './medhem/qrcode.js', './medhem/data.json', './st-kompassen/', './st-kompassen/index.html',];
+const VERSION = 'ak-v10s72-snabbkompass';
+const SHELL = ['./', './index.html', './om/', './om/index.html', './pm/pm.css', './shared.css', './snabb/snabb.css', './usability.js', './search-terms.js', './popularity.js', './visitor-analytics.js', './popularity-config.js', './statistik.html', './manifest.webmanifest', './logo-v2.png', './favicon.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './ak_index.json', './barn/', './barn/index.html', './barn/app.js', './barn/data.json', './barn/manifest.webmanifest', './medhem/', './medhem/index.html', './medhem/app.js', './medhem/medhem.css', './medhem/qrcode.js', './medhem/data.json', './st-kompassen/', './st-kompassen/index.html',];
 // cache:'reload' skips the browser's HTTP cache (GitHub Pages: max-age=600), so a new release never
 // stores a ten-minute-old copy of a file from the previous one.
 const fresh = url => new Request(url, {cache: 'reload'});
@@ -18,6 +18,8 @@ self.addEventListener('install', e => {
     // since the previous release is copied from that release's cache instead of downloaded again.
     try {
       const idx = await (await c.match('./ak_index.json')).json();
+      // The one-page guides (Snabbkompass) work offline too.
+      await Promise.allSettled(idx.docs.filter(d => d.snabb).map(d => c.add(fresh('./snabb/' + d.id + '/'))));
       await Promise.allSettled(Object.entries(idx.shards).map(async ([area, f]) => {
         const url = './' + f + '?v=' + encodeURIComponent((idx.shardHash || {})[area] || idx.v);
         const old = idx.shardHash && idx.shardHash[area] ? await caches.match(url) : undefined;

@@ -246,3 +246,7 @@ footer>a{margin-right:22px}
 .pnav select.sections{max-width:min(46vw,260px);margin-left:8px}
 .pnav .next-hit{margin-left:8px;border:1px solid var(--line);background:#fff8e6;border-radius:8px;padding:4px 10px;font-size:13px}
 @media (prefers-color-scheme:dark){.pnav .next-hit{background:#3a2a12;color:inherit}}
+
+/* Snabbkompass: the one-page guide, beside the link to the original. */
+.actions a.snabb,.cards .card .actions a.snabb{display:inline-flex;align-items:center;gap:6px;background:#b82532;border-color:#b82532;color:#fff;font-weight:650}
+.actions a.snabb:hover{background:#97202b;border-color:#97202b;color:#fff}

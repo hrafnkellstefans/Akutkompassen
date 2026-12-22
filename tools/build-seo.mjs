@@ -236,7 +236,7 @@ ${siteHead('vuxna')}
 <p class="badge">Lokalt PM · ${esc(d.src || 'Region Uppsala')}</p>
 <h1>${esc(d.t)}</h1>
 <p class="meta">${meta}</p>
-${isOld(d) ? `<p class="old"><b>Äldre dokument.</b> Kontrollera i DocPlus om det finns en nyare version.</p>\n` : ''}<p class="actions"><a class="btn primary" href="/#pm=${esc(d.id)}">Öppna i Akutkompassen</a><a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${d.src ? 'Original (PDF)' : 'Original i DocPlus'} ${ext}</a></p>
+${isOld(d) ? `<p class="old"><b>Äldre dokument.</b> Kontrollera i DocPlus om det finns en nyare version.</p>\n` : ''}<p class="actions"><a class="btn primary" href="/#pm=${esc(d.id)}">Öppna i Akutkompassen</a>${d.snabb && d.snabb === d.publishedOn ? `<a class="btn" href="/snabb/${esc(d.id)}/">Snabbkompass</a>` : ''}<a class="btn" href="${esc(d.url)}" target="_blank" rel="noopener">${d.src ? 'Original (PDF)' : 'Original i DocPlus'} ${ext}</a></p>
 <p class="source-note">${d.src ? `Textvy från originaldokumentet från ${esc(d.src)} sjukhuset, som inte finns i DocPlus. Radbrytningar och tabeller kan avvika. Kontrollera alltid att du har aktuell version.` : `Textvy från PDF-originalet i Region Uppsalas dokumentarkiv DocPlus. Radbrytningar och tabeller kan avvika${TEXT[d.id].some(c => redact(c[1]) !== c[1].normalize('NFC')) ? ', och e-postadresser och mobilnummer visas bara i originalet' : ''}. Kontrollera alltid aktuell version och layout i DocPlus.${checked}`}</p>
 </div>
 <div class="text" id="text">

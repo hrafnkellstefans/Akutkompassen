@@ -636,3 +636,14 @@ Kompartmentsyndrom: tryckmätning används igen vid svårtolkad klinik (den gaml
 - **Länk:** GL329 ESGE nedre GI-blödning 2021 går nu direkt till PDF:en hos ESGE. Den tidigare DOI-länken fungerar i webbläsare men gav 404 i GitHubs kontroll.
 - **Veckokontrollen:** Springers mellansida (idp.springer.com) räknas som "kunde inte kontrolleras automatiskt" i stället för som ett försvunnet dokument.
 - `tracking/documents.json` är uppdaterad.
+
+## Snabbkompass 22 december 2026 (ak-v10s72-snabbkompass)
+
+En sida per PM med det som behövs för beslut under ett pågående pass. Knappen **Snabbkompass** står bredvid "Original i DocPlus" på kortet, i läsvyn och på PM-sidan. Fyra väderstreck, alltid på samma plats: **N Nu, Ö Överväg, S Se upp, V Vidare**.
+
+Första tio: 10049 Septisk chock, 14513 Akut bröstsmärta, 33933 Rädda hjärnan, 29288 Hjärnblödning, 49571 Aortadissektion typ B, 9027 Massiv blödning, 89 DKA, 20808 Meningit och encefalit, 17927 GI-blödning, 7809 Eklampsi.
+
+- **Innehållet** finns i `snabb/guides.json`. Varje rad har sidhänvisning till PM:et. Otydligheter i PM:et visas under "Oklart i PM:et" i stället för att fyllas i.
+- **Genomläsning:** de tio första är genomlästa av Kjell Stefansson 2026-12-22 (fältet `last`), vilket visas överst och nederst. En guide utan `last` märks "Utkast, ej genomläst". Varje sida har en ansvarsfriskrivning. PM-författarna har inte granskat guiderna.
+- **Nya PM-versioner:** fältet `pm` är PM:ets godkännandedatum. Får PM:et ett nytt datum försvinner knappen och `tools/build-snabb.mjs` stannar tills guiden har gåtts igenom.
+- **Bygg:** `node tools/build-snabb.mjs`, sedan `shard-hashes`, `csp`, `build-seo` och `npm test`. Sidorna skrivs ut på en A4 och finns offline.
